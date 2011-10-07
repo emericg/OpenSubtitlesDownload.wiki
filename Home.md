@@ -40,4 +40,4 @@ If you want write permission for this repository, just ask me at emeric.grange@g
 You can help us finding bugs, proposing new functionalities and more directly on this website ! Click on the "New issue" button in the menu to do that.
 
 # License
-*OpenSubtitles download* is released under "GPL v3.":http://www.gnu.org/licenses/gpl.html license
+*OpenSubtitles download* is released under the [GPL v3](http://www.gnu.org/licenses/gpl.html) license
