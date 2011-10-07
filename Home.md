@@ -8,19 +8,19 @@ The subtitles are downloaded from www.opensubtitles.org. The search is done **ex
 
 # Installation
 
-## Requirements
+### Requirements
 * python2 (see [[modifications for python3]])
 * gzip
 * wget
 * zenity (for gnome environments)
 
 
-## Installation
+### Installation
 * [[Installation as a nautilus script]]
 * [[Installation under gnome environment]]
 
 
-## Language selection
+### Language selection
 Edit your **opensubtitles-download.py** file
 
 Look for the [[SubLanguageID]] parameter and change it with the one corresponding with the language you want. To do that, check this [[SubLanguageID]] list.
@@ -29,17 +29,15 @@ Look for the [[SubLanguageID]] parameter and change it with the one correspondin
 SubLanguageID = 'eng'
 </pre>
 
-
 # Get involved
 
-## Programmers
+### Programmers
 You can browse the git repository here on GitHub and submit patches !
 If you want write permission for this repository, just ask me at emeric.grange@gmail.com.
 
 
-## Users
+### Users
 You can help us finding bugs, proposing new functionalities and more directly on this website ! Click on the "New issue" button in the menu to do that.
-
 
 # License
 *OpenSubtitles download* is released under "GPL v3.":http://www.gnu.org/licenses/gpl.html license
