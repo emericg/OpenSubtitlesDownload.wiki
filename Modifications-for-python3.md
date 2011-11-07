@@ -1,15 +1,4 @@
-OpenSubtitles Download work well with **python 3.x**
-
-### Change xml rpc library import
-
-You just have to manually modify line 32 of the script, from :
-<pre>
-"from xmlrpclib import ServerProxy, Error"
-</pre>
-to :
-<pre>
-"from xmlrpc.client import ServerProxy, Error"
-</pre>
+OpenSubtitles Download works well with **python 3.x**
 
 ### Python interpreter
 
@@ -26,4 +15,15 @@ If you want to use OpenSubtitles Download with a specific interpreter, set the v
 or
 <pre>
 #!/usr/bin/python3
+</pre>
+
+### Change xml rpc library import
+
+You just have to manually modify line 32 of the script, from :
+<pre>
+"from xmlrpclib import ServerProxy, Error"
+</pre>
+to :
+<pre>
+"from xmlrpc.client import ServerProxy, Error"
 </pre>
