@@ -1,4 +1,4 @@
-OpenSubtitles Download works well with **python 3.x**
+OpenSubtitles Download works well with **python 3.x** !
 
 ### Python interpreter
 
