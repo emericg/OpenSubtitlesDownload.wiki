@@ -2,7 +2,7 @@ Welcome to the opensubtitles-download wiki !
 
 This little software written in python is build to help you **finding and downloading video subtitles**. It can be used as a nautilus script, or as a simple software working under gnome or kde desktop environments.
 
-The subtitles are downloaded from www.opensubtitles.org. The search is done **extracting a hash from the video file** beside using the filename, this way you have more chance to get the correct subtitle for your video, **avoiding synchronization problems**.
+The subtitles are downloaded from [www.opensubtitles.org](www.opensubtitles.org). The search is done **extracting a hash from the video file** beside using the filename, this way you have more chance to get the correct subtitle for your video, **avoiding synchronization problems**.
 
 # Installation
 
