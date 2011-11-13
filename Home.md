@@ -8,6 +8,8 @@ The subtitles are downloaded from [www.opensubtitles.org](www.opensubtitles.org)
 
 ![Download selected subtitle](http://emericgrange.com/archives/opensubtitles-download/osd_download.png)
 
+![Enjoy your subtitled video !](http://emericgrange.com/archives/opensubtitles-download/osd_watch.png)
+
 # Installation
 
 ### Requirements
