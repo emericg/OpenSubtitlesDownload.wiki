@@ -4,6 +4,10 @@ This little software written in _python_ is build to help you **finding and down
 
 The subtitles are downloaded from [www.opensubtitles.org](www.opensubtitles.org). The search is done **extracting a hash from the video file** beside using the filename, this way you have more chance to get the correct subtitle for your video, **avoiding synchronization problems**.
 
+![Start subtitle search](http://emericgrange.com/archives/opensubtitles-download/osd_start.png)
+
+![Download selected subtitle](http://emericgrange.com/archives/opensubtitles-download/osd_download.png)
+
 # Installation
 
 ### Requirements
