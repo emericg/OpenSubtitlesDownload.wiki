@@ -8,9 +8,11 @@ The subtitle search is done **extracting a hash from the video file** beside usi
 ![Start subtitle search](http://emericgrange.com/archives/opensubtitles-download/osd_start.png)
 
 ![Download selected subtitle](http://emericgrange.com/archives/opensubtitles-download/osd_download.png)
-If 
+
+If multiple subtitles are available, just pick one from the list !
 ![Multiple subtitles selection](http://www.emericdev.com/wp-content/uploads/2010/05/osd_select.png)
 
+Enjoy your subtitled video !
 ![Enjoy your subtitled video !](http://emericgrange.com/archives/opensubtitles-download/osd_watch.png)
 
 # Installation
