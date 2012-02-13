@@ -2,11 +2,14 @@ Welcome to the **opensubtitles-download** wiki !
 
 This little software written in _python_ is build to help you **finding and downloading video subtitles**. It can be used as a _nautilus script_, or as a _simple software_ working under Gnome or KDE desktop environments.
 
-The subtitles are downloaded from [www.opensubtitles.org](www.opensubtitles.org). The search is done **extracting a hash from the video file** beside using the filename, this way you have more chance to get the correct subtitle for your video, **avoiding synchronization problems**.
+The subtitles are downloaded from [www.opensubtitles.org](www.opensubtitles.org). Please note that this software is not affiliated with www.opensubtitles.org website.
+The subtitle search is done **extracting a hash from the video file** beside using the filename, this way you have more chance to get the correct subtitle for your video, **avoiding synchronization problems**.
 
 ![Start subtitle search](http://emericgrange.com/archives/opensubtitles-download/osd_start.png)
 
 ![Download selected subtitle](http://emericgrange.com/archives/opensubtitles-download/osd_download.png)
+If 
+![Multiple subtitles selection](http://www.emericdev.com/wp-content/uploads/2010/05/osd_select.png)
 
 ![Enjoy your subtitled video !](http://emericgrange.com/archives/opensubtitles-download/osd_watch.png)
 
