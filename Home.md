@@ -29,7 +29,7 @@ Edit your **opensubtitles-download.py** file. Look for the SubLanguageIDs parame
 SubLanguageIDs = ['eng']
 </pre>
 
-You can also search for subtitles in several languages ​​**at once**. To do that, you need to change your SubLanguageIDs like this (:
+You can also search for subtitles in several languages ​​**at once**. To do that, you need to change your SubLanguageIDs like this :
 
 **Option 1** download the first language available only
 
