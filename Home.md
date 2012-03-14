@@ -21,20 +21,31 @@ The subtitles search is done by **extracting a hash from the video file** and no
 * [[Installation under KDE desktop environment]]
 
 ### Language selection
-Edit your **opensubtitles-download.py** file
+Edit your **opensubtitles-download.py** file. Look for the SubLanguageIDs parameter and change it with the search language you want. You will need to uses a 2-letter ([ISO 639](http://en.wikipedia.org/wiki/ISO_639)-1) or 3-letter ([ISO 639](http://en.wikipedia.org/wiki/ISO_639)-2) language codes. You can check this [[SubLanguageID]]s list, or use [the one from opensubtitles.org](http://www.opensubtitles.org/addons/export_languages.php). The default language is English.
 <pre>
 SubLanguageIDs = ['eng']
 </pre>
-Look for the SubLanguageIDs parameter and change it with the search language you want. You will need to uses a 2-letter ([ISO 639](http://en.wikipedia.org/wiki/ISO_639)-1) or 3-letter ([ISO 639](http://en.wikipedia.org/wiki/ISO_639)-2) language codes. You can check this [[SubLanguageID]]s list, or use [the one from opensubtitles.org](http://www.opensubtitles.org/addons/export_languages.php)
 
-Starting from the v2.0, you can also search for subtitles in several languages ​​**at once**. To do that, you need to change your SubLanguageIDs like this :
+You can also search for subtitles in several languages ​​**at once**. To do that, you need to change your SubLanguageIDs like this (:
+
+**Option 1** download the first language available only
+
+* If there is only one subtitle found (either English or French), it will be automatically downloaded.
+* If there is several subtitles found (either English and/or French), the user will see the "selection window" with all subtitles found in it, and can choose which subtitle he want with the help of a "language" column.
+
 <pre>
-SubLanguageIDs = ['eng,fre'] _to download the first language available only_
-</pre>
-<pre>
-SubLanguageIDs = ['eng','fre'] _to download all selected languages_
+SubLanguageIDs = ['eng,fre']
 </pre>
 
+**Option 2** download all selected languages
+
+* If there is only one subtitle found (either English of French), it will be automatically downloaded.
+* If there is only one English AND one French subtitle found, they will be automatically downloaded.
+* If there is several subtitles found (English and/or French), the user will see a different "selection window" for each language.
+
+<pre>
+SubLanguageIDs = ['eng','fre']
+</pre>
 
 # Get involved
 
