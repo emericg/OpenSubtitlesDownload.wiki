@@ -8,6 +8,9 @@ The subtitles search is done by **extracting a hash from the video file** and no
 
 # Installation
 
+### Download
+You can download the script on [this page](https://github.com/emericg/opensubtitles-download/downloads).
+
 ### Requirements
 * python2 (see [[modifications for python3]])
 * wget
@@ -20,7 +23,7 @@ The subtitles search is done by **extracting a hash from the video file** and no
 * [[Installation under Gnome desktop environment]]
 * [[Installation under KDE desktop environment]]
 
-### Language selection
+### Change search language
 Edit your **opensubtitles-download.py** file. Look for the SubLanguageIDs parameter and change it with the search language you want. You will need to uses a 2-letter ([ISO 639](http://en.wikipedia.org/wiki/ISO_639)-1) or 3-letter ([ISO 639](http://en.wikipedia.org/wiki/ISO_639)-2) language codes. You can check this [[SubLanguageID]]s list, or use [the one from opensubtitles.org](http://www.opensubtitles.org/addons/export_languages.php). The default language is English.
 <pre>
 SubLanguageIDs = ['eng']
