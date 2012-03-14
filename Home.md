@@ -1,9 +1,9 @@
-Welcome to the **opensubtitles-download** wiki !
+Welcome to the **opensubtitles-download** wiki!
 
 This little software written in _python_ is build to help you **finding and downloading video subtitles**. It can be used as a _nautilus script_, or as a _simple software_ working under Gnome or KDE desktop environments.
 
 The subtitles are downloaded from [www.opensubtitles.org](www.opensubtitles.org). Please note that this software is not affiliated with www.opensubtitles.org website.
-The subtitle search is done **extracting a hash from the video file** beside using the filename, this way you have more chance to get the correct subtitle for your video, **avoiding synchronization problems**.
+The subtitles search is done by **extracting a hash from the video file** and not by using the filename, this way you have more chance to get the correct subtitles for your video, **avoiding synchronization problems**.
 
 
 # Installation
@@ -12,30 +12,37 @@ The subtitle search is done **extracting a hash from the video file** beside usi
 * python2 (see [[modifications for python3]])
 * wget
 * gzip
-* zenity (for Gnome environments)
-* kdialog (for KDE environments)
+* zenity (for Gnome desktop environment)
+* kdialog (for KDE desktop environment)
 
 ### Installation
 * [[Installation as a nautilus script]]
-* [[Installation under gnome environment]]
+* [[Installation under Gnome desktop environment]]
+* [[Installation under KDE desktop environment]]
 
 ### Language selection
 Edit your **opensubtitles-download.py** file
-
-Look for the [[SubLanguageID]] parameter and change it with the one corresponding with the language you want. To do that, check this [[SubLanguageID]] list.
-
 <pre>
-SubLanguageID = 'eng'
+SubLanguageIDs = ['eng']
+</pre>
+Look for the SubLanguageIDs parameter and change it with the search language you want. You will need to uses a 2-letter ([ISO 639](http://en.wikipedia.org/wiki/ISO_639)-1) or 3-letter ([ISO 639](http://en.wikipedia.org/wiki/ISO_639)-2) language codes. You can check this [[SubLanguageID]]s list, or use [the one from opensubtitles.org](http://www.opensubtitles.org/addons/export_languages.php)
+
+Starting from the v2.0, you can also search for subtitles in several languages ​​**at once**. To do that, you need to change your SubLanguageIDs like this :
+<pre>
+SubLanguageIDs = ['eng,fre'] _to download the first language available only_
+</pre>
+<pre>
+SubLanguageIDs = ['eng','fre'] _to download all selected languages_
 </pre>
 
 
 # Get involved
 
 ### Users
-You can help us finding bugs, proposing new functionalities and more directly on this website ! Click on the "New issue" button in the menu to do that.
+You can help us finding bugs, proposing new functionalities and more directly on this website! Click on the "New issue" button in the menu to do that.
 
-### Programmers
-You can browse the git repository here on GitHub and submit patches !
+### Developers
+You can browse the git repository here on GitHub and submit patches!
 If you want write permission for this repository, just ask me at emeric.grange@gmail.com.
 
 
@@ -45,12 +52,12 @@ If you want write permission for this repository, just ask me at emeric.grange@g
 
 # Screenshots
 
-![Start subtitle search](http://emericgrange.com/archives/opensubtitles-download/osd_start.png)
+![Start subtitles search](http://emericgrange.com/archives/opensubtitles-download/osd_start.png)
 
-![Download selected subtitle](http://emericgrange.com/archives/opensubtitles-download/osd_download.png)
+![Download selected subtitles](http://emericgrange.com/archives/opensubtitles-download/osd_download.png)
 
-If multiple subtitles are available, just pick one from the list !
+If multiple subtitles are available, just pick one from the list!
 ![Multiple subtitles selection](http://www.emericdev.com/wp-content/uploads/2010/05/osd_select.png)
 
-Enjoy your subtitled video !
-![Enjoy your subtitled video !](http://emericgrange.com/archives/opensubtitles-download/osd_watch.png)
+Enjoy your subtitled video!
+![Enjoy your subtitled video!](http://emericgrange.com/archives/opensubtitles-download/osd_watch.png)
