@@ -13,13 +13,13 @@
 * Download the correct package
 * Extract "opensubtitles-download.py"
 
-Installation with Gnome 2
+Installation with GNOME 2
 <pre>
 cp /where/is/your/opensubtitles-download.py ~/.gnome2/nautilus-scripts/opensubtitles-download.py
 chmod u+x ~/.gnome2/nautilus-scripts/opensubtitles-download.py
 </pre>
 
-Installation with Gnome 3
+Installation with GNOME 3
 <pre>
 cp /where/is/your/opensubtitles-download.py ~/.gnome3/nautilus-scripts/opensubtitles-download.py
 chmod u+x ~/.gnome3/nautilus-scripts/opensubtitles-download.py
