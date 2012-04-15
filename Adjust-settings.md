@@ -1,0 +1,58 @@
+You can adjust several settings to make opensubtitles-download even better !
+
+# Change search language
+
+Edit your **opensubtitles-download.py** file and look for the "**Language selection**" section.
+
+Find the **SubLanguageIDs** parameter and change it with the search language you want. You will need to uses a 2-letter ([ISO 639](http://en.wikipedia.org/wiki/ISO_639)-1) or 3-letter ([ISO 639](http://en.wikipedia.org/wiki/ISO_639)-2) language codes. You can check this [[SubLanguageID]]s list, or use [the one from opensubtitles.org](http://www.opensubtitles.org/addons/export_languages.php). The default language is English.
+<pre>
+SubLanguageIDs = ['eng']
+</pre>
+
+You can also search for subtitles in several languages ​​**at once**. To do that, you need to change your SubLanguageIDs like this :
+
+**Option 1** download the first language available only
+
+* If there is only one subtitle found (either English or French), it will be automatically downloaded.
+* If there is several subtitles found (either English and/or French), the user will see the "selection window" with all subtitles found in it, and can choose which subtitle he want with the help of a "language" column.
+
+<pre>
+SubLanguageIDs = ['eng,fre']
+</pre>
+
+**Option 2** download all selected languages
+
+* If there is only one subtitle found (either English of French), it will be automatically downloaded.
+* If there is only one English AND one French subtitle found, they will be automatically downloaded.
+* If there is several subtitles found (English and/or French), the user will see a different "selection window" for each language.
+
+<pre>
+SubLanguageIDs = ['eng','fre']
+</pre>
+
+# Subtitle selection windows
+
+Edit your **opensubtitles-download.py** file and look for "**Settings**" section.
+You can change the width and the height of the subtitles selection windows. Values are in pixels.
+<pre>
+# You can change the subtitle selection GUI size:
+gui_width  = 720
+gui_height = 320
+</pre>
+
+You can also choose to show or hide additional columns from the slection windows:
+<pre>
+opt_selection_language = 'auto'  # Show subtitles language
+opt_selection_hi       = 'auto'  # Is it a subtitles with Hearing Impaired informations
+opt_selection_cd       = 'auto'  # Number of CD
+opt_selection_rating   = 'off'   # User rating for the subtitles
+opt_selection_count    = 'off'   # Number of user downloads for the subtitle
+</pre>
+If you choose "auto", these additional columns will only be displayed if they contains valuable informations. For instance the "language" will only be displayed if you are looking for multiples languages at once, and the _HI_ column will only be displayed if at least one of the subtitles found has hearing impaired informations.
+
+# Other options
+Edit your **opensubtitles-download.py** file and look for "**Settings**" section.
+The **opt_file_languagecode** parameter let you decide whether or not embed _language codes_ into the subtitles file name.
+<pre>
+opt_file_languagecode  = 'off'
+</pre>
