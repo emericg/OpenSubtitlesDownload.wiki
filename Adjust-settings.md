@@ -1,4 +1,4 @@
-You can adjust several settings to make opensubtitles-download even better !
+You can adjust several settings to make opensubtitles-download even better!
 
 # Change search language
 
@@ -9,7 +9,7 @@ Find the **SubLanguageIDs** parameter and change it with the search language you
 SubLanguageIDs = ['eng']
 </pre>
 
-You can also search for subtitles in several languages ​​**at once**. To do that, you need to change your SubLanguageIDs like this :
+You can also search for subtitles in several languages ​​**at once**. To do that, you need to change your SubLanguageIDs like this:
 
 **Option 1** download the first language available only
 
@@ -55,4 +55,12 @@ Edit your **opensubtitles-download.py** file and look for "**Settings**" section
 The **opt_file_languagecode** parameter let you decide whether or not embed _language codes_ into the subtitles file name.
 <pre>
 opt_file_languagecode  = 'off'
+</pre>
+
+The subtitles files will look like this when this feature is enabled:
+
+<pre>
+/videos/mymovie.mp4
+/videos/mymovie_en.srt
+/videos/mymovie_fr.srt
 </pre>
