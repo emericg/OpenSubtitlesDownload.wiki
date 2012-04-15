@@ -25,8 +25,14 @@ You can download the script on [this page](https://github.com/emericg/opensubtit
 
 ### Adjust settings
 
-You can adjust several settings to make opensubtitles-download even better ! See more on the [[Adjust settings]] page.
-Available options includes _language selection_, _GUI size_, _additionnal columns_ for the subtitles selection windows, and _language codes embeded into the subtitles files names_.
+You can **adjust several settings** to make opensubtitles-download **even better**! See more on the [[Adjust settings]] page.
+
+Available **options** includes:
+
+* Language selection
+* GUI window size
+* Additionnal columns for the subtitles selection window
+* Language codes embeded into the subtitles files names
 
 # Get involved
 
