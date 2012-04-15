@@ -23,32 +23,10 @@ You can download the script on [this page](https://github.com/emericg/opensubtit
 * [[Installation under GNOME desktop environment]]
 * [[Installation under KDE desktop environment]]
 
-### Change search language
-Edit your **opensubtitles-download.py** file. Look for the SubLanguageIDs parameter and change it with the search language you want. You will need to uses a 2-letter ([ISO 639](http://en.wikipedia.org/wiki/ISO_639)-1) or 3-letter ([ISO 639](http://en.wikipedia.org/wiki/ISO_639)-2) language codes. You can check this [[SubLanguageID]]s list, or use [the one from opensubtitles.org](http://www.opensubtitles.org/addons/export_languages.php). The default language is English.
-<pre>
-SubLanguageIDs = ['eng']
-</pre>
+### Adjust settings
 
-You can also search for subtitles in several languages ​​**at once**. To do that, you need to change your SubLanguageIDs like this :
-
-**Option 1** download the first language available only
-
-* If there is only one subtitle found (either English or French), it will be automatically downloaded.
-* If there is several subtitles found (either English and/or French), the user will see the "selection window" with all subtitles found in it, and can choose which subtitle he want with the help of a "language" column.
-
-<pre>
-SubLanguageIDs = ['eng,fre']
-</pre>
-
-**Option 2** download all selected languages
-
-* If there is only one subtitle found (either English of French), it will be automatically downloaded.
-* If there is only one English AND one French subtitle found, they will be automatically downloaded.
-* If there is several subtitles found (English and/or French), the user will see a different "selection window" for each language.
-
-<pre>
-SubLanguageIDs = ['eng','fre']
-</pre>
+You can adjust several settings to make opensubtitles-download even better ! See more on the [[Adjust settings]] page.
+Available options includes _language selection_, _GUI size_, _additionnal columns_ for the subtitles selection windows, and _language codes embeded into the subtitles files names_.
 
 # Get involved
 
@@ -57,8 +35,7 @@ You can help us finding bugs, proposing new functionalities and more directly on
 
 ### Developers
 You can browse the git repository here on GitHub and submit patches!
-If you want write permission for this repository, just ask me at emeric.grange@gmail.com.
-
+If you want write permission for this repository, just ask me at [emeric.grange@gmail.com](mailto:emeric.grange@gmail.com).
 
 # License
 *OpenSubtitles download* is released under the [GPL v3](http://www.gnu.org/licenses/gpl.html) license
