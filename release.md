@@ -2,6 +2,7 @@
 
 ## version 2.0
 * Multiple language search!
+* Tunable parameters
 * Updated download messages
 * Updated error messages
 * Code cleanup
