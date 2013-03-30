@@ -12,16 +12,15 @@ The subtitles search is done by **extracting a hash from the video file** and no
 You can download the script on [this page](https://github.com/emericg/opensubtitles-download/downloads).
 
 ### Requirements
-* python2 (see [[modifications for python3]])
+* python2 or python3
 * wget
 * gzip
 * zenity (for GNOME desktop environment)
-* kdialog (for KDE desktop environment)
+* kdialog (for KDE desktop environment / note: deprecated)
 
 ### Installation
 * [[Installation as a nautilus script]]
 * [[Installation under GNOME desktop environment]]
-* [[Installation under KDE desktop environment]]
 
 ### Adjust settings
 
