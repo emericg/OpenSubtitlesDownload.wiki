@@ -15,8 +15,8 @@ You can download the script on [this page](https://github.com/emericg/opensubtit
 * python2 or python3
 * wget
 * gzip
-* zenity (for GNOME desktop environment)
-* kdialog (for KDE desktop environment / note: deprecated)
+* zenity (for native GNOME desktop environment / can also be used in a KDE desktop environment)
+* kdialog (for native KDE desktop environment / note: deprecated)
 
 ### Installation
 * [[Installation as a nautilus script]]
