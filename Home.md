@@ -9,7 +9,7 @@ Subtitles service is powered by [www.opensubtitles.org](www.opensubtitles.org). 
 # Installation
 
 ### Download
-You can download this script on [the download page](Download-the-software).
+You can download this script on [the download page](wiki/Download-the-software).
 
 ### Requirements
 * python (version 2 or 3)
