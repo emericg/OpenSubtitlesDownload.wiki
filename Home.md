@@ -1,18 +1,20 @@
 Welcome to the **opensubtitles-download** wiki!
 
-This little software written in _python_ is build to help you **finding and downloading video subtitles**. It can be used as a _nautilus script_, or as a _simple software_ working under GNOME or KDE desktop environments.
+This little software written in _python_ is built to help you **finding and downloading video subtitles**. It can be used as a _nautilus script_, or as a _simple software_ working under GNOME or KDE desktop environments.
 
-The subtitles are downloaded from [www.opensubtitles.org](www.opensubtitles.org). Please note that this software is not affiliated with www.opensubtitles.org website.
+**Subtitles service is powered by [www.OpenSubtitles.org](wwwopensubtitles.org)**
+
 The subtitles search is done by **extracting a hash from the video file** and not by using the filename, this way you have more chance to get the correct subtitles for your video, **avoiding synchronization problems**.
 
 
 # Installation
 
 ### Download
-You can download the script on [this page](https://github.com/emericg/opensubtitles-download/downloads).
+You can download this script on [[the download page]].
+[the download page](https://github.com/emericg/opensubtitles-download/downloads).
 
 ### Requirements
-* python2 or python3
+* python, version 2 or 3
 * wget
 * gzip
 * zenity (for native GNOME desktop environment / can also be used in a KDE desktop environment)
@@ -43,7 +45,7 @@ You can browse the git repository here on GitHub and submit patches!
 If you want write permission for this repository, just ask me at [emeric.grange@gmail.com](mailto:emeric.grange@gmail.com).
 
 # License
-*OpenSubtitles download* is released under the [GPL v3](http://www.gnu.org/licenses/gpl.html) license
+*OpenSubtitles download* is a free software released under the [GPL v3](http://www.gnu.org/licenses/gpl.html) license.
 
 
 # Screenshots
