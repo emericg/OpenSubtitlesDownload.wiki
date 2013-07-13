@@ -1,18 +1,30 @@
-## Releases
 
-Check out the [release notes](Release-notes)!
-
-### Version 2
+### version 2.0
 https://github.com/emericg/opensubtitles-download/releases/tag/v2.0
+* Multiple language search!
+* Tunable parameters
+* Updated download messages
+* Updated error messages
+* Code cleanup
 
-### Version 1.1 (deprecated!)
+### version 1.1 (deprecated!)
 https://github.com/emericg/opensubtitles-download/releases/tag/v1.1
+* Updated error messages
+* Progress bar when downloading subtitles
+* Handle movie / tv-show episode names with quotes
+* Handle file names with quotes
+* Code cleanup
 
-### Version 1.0 (deprecated!)
+### version 1.0 (deprecated!)
 https://github.com/emericg/opensubtitles-download/releases/tag/v1.0
+* First public release!
+* Query subtitles for movies, documentaries, tv shows and more
+* Automatic download if only one subtitle is available
+* Simultaneous subtitles search
+* Code cleanup
 
 ## Development snapshot
 
-Always up to date, and potentially buggy version:
+This version is extracted from the development tree. You can expect a always up to date version, with new features as well as new bugs! Reserved for the adventurous people out there.
 
 https://github.com/emericg/opensubtitles-download/archive/master.zip
