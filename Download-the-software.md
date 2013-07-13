@@ -1,7 +1,6 @@
-
 ## Releases
 
-Check out the [release notes][release]!
+Check out the [release notes](Release-notes)!
 
 ### Version 2
 https://github.com/emericg/opensubtitles-download/releases/tag/v2.0
