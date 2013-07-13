@@ -1,11 +1,10 @@
 Welcome to the **opensubtitles-download** wiki!
 
-This little software written in _python_ is built to help you **finding and downloading video subtitles**. It can be used as a _nautilus script_, or as a _simple software_ working under GNOME or KDE desktop environments.
+This little software, written in _python_, is built to help you quickly **find and download subtitles for your favorite videos**. It can be used as a _nautilus script_, or as a _regular application_ working under GNOME or KDE desktop environments. You can also use it in full _console mode_!
 
-**Subtitles service is powered by [www.OpenSubtitles.org](wwwopensubtitles.org)**
+The subtitles are downloaded from [www.OpenSubtitles.org](www.opensubtitles.org). The search is done by precisely identifying your videos using a hash computed from your files, and not by using filenames. This way, you have more chance to get the **exact subtitles corresponding to your videos**, avoiding synchronization problems between the subtitles and the soundtrack.
 
-The subtitles search is done by **extracting a hash from the video file** and not by using the filename, this way you have more chance to get the correct subtitles for your video, **avoiding synchronization problems**.
-
+Subtitles service is powered by [www.OpenSubtitles.org](www.opensubtitles.org). Big thanks to their hard work on this amazing project! Be sure to give them your [support](http://www.opensubtitles.org/support) if you appreciate the service provided.
 
 # Installation
 
@@ -14,11 +13,11 @@ You can download this script on [[the download page]].
 [the download page](https://github.com/emericg/opensubtitles-download/downloads).
 
 ### Requirements
-* python, version 2 or 3
+* python (version 2 or 3)
 * wget
 * gzip
 * zenity (for native GNOME desktop environment / can also be used in a KDE desktop environment)
-* kdialog (for native KDE desktop environment / note: deprecated)
+* kdialog (for native KDE desktop environment / note: **deprecated**)
 
 ### Installation
 * [[Installation as a nautilus script]]
@@ -46,7 +45,6 @@ If you want write permission for this repository, just ask me at [emeric.grange@
 
 # License
 *OpenSubtitles download* is a free software released under the [GPL v3](http://www.gnu.org/licenses/gpl.html) license.
-
 
 # Screenshots
 
