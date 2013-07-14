@@ -1,11 +1,4 @@
-### version "next" (development snapshot)
-https://github.com/emericg/opensubtitles-download/archive/master.zip
-
-**Note:** This version is extracted from the development tree. You can expect a always up to date version, with new features as well as new bugs! Reserved for the adventurous people out there.
-
-* Autodetect python version
-* The "cancel" buton of the subtitles found list has been fixed
-* ...
+## Stable releases
 
 ### version 2.0
 https://github.com/emericg/opensubtitles-download/releases/tag/v2.0
@@ -30,3 +23,15 @@ https://github.com/emericg/opensubtitles-download/releases/tag/v1.0
 * Automatic download if only one subtitle is available
 * Simultaneous subtitles search
 * Code cleanup
+
+## Unstable release
+
+### version "next" (development snapshot)
+
+https://github.com/emericg/opensubtitles-download/archive/master.zip
+
+**Note:** This version is extracted from the development tree. You can expect a always up to date version, with new features as well as new bugs! Reserved for the most adventurous people out there ;-)
+
+* Autodetect python version
+* The "cancel" buton of the subtitles selection window has been fixed
+* ...
