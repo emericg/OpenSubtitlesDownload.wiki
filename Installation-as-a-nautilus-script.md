@@ -3,8 +3,8 @@
 * Download the correct package
 
 * Extract "opensubtitles-download.py" into the nautilus-scripts folder
- * [Gnome 3] you can find this folder at '~/.local/share/nautilus/scripts'
- * [Gnome 2] you can find this folder at '~/.gnome2/nautilus-scripts'
+ * [Gnome 3] you can find (or create) this folder at '~/.local/share/nautilus/scripts'
+ * [Gnome 2] you can find (or create) this folder at '~/.gnome2/nautilus-scripts'
  * or find it with nautilus, by "right clicking" a folder or a file, **Scripts** → **Open scripts folder** (Note: The submenu 'Scripts' only appears once you have at least one script in the scripts directory)
 
 * Make it executable (right click on the script file, **Properties** → **Permissions** → **Allow executing file as program**)
@@ -17,13 +17,15 @@
 
 Installation under **Gnome 3** desktop environment
 <pre>
-cp /where/is/your/opensubtitles-download.py ~/.local/share/nautilus/scripts/opensubtitles-download.py
+mkdir -p ~/.local/share/nautilus/scripts
+cp opensubtitles-download.py ~/.local/share/nautilus/scripts/opensubtitles-download.py
 chmod u+x ~/.local/share/nautilus/scripts/opensubtitles-download.py
 </pre>
 
 Installation under **Gnome 2** desktop environment
 <pre>
-cp /where/is/your/opensubtitles-download.py ~/.gnome2/nautilus-scripts/opensubtitles-download.py
+mkdir -p ~/.gnome2/nautilus-scripts
+cp opensubtitles-download.py ~/.gnome2/nautilus-scripts/opensubtitles-download.py
 chmod u+x ~/.gnome2/nautilus-scripts/opensubtitles-download.py
 </pre>
 
