@@ -6,6 +6,17 @@ The subtitles are downloaded from [OpenSubtitles.org](www.opensubtitles.org). Th
 
 Subtitles service is powered by [www.opensubtitles.org](www.opensubtitles.org). Big thanks to their hard work on this amazing project! Be sure to give them your [support](http://www.opensubtitles.org/support) if you appreciate the service provided.
 
+# Features
+
+- Query subtitles in more than 60 different languages for documentaries, movies, TV shows and more...
+- Query subtitles in multiple languages at once.
+- Select multiple video files to search their subtitles simultaneously.
+- Select different target languages to search them simultaneously.
+- Detect valid video files (using mime types and file extensions).
+- Detect correct video titles by computing hash file signatures, not by reading the filenames.
+- Download subtitles automatically if only one is available, select the one you want otherwise.
+- Rename downloaded subtitles to match source video file. Possibility to append the language code to the file name (ex: movie_en.srt).
+
 # Installation
 
 ### Download
@@ -13,8 +24,7 @@ You can download this script on [the download page](wiki/Download-the-software).
 
 ### Requirements
 * python (version 2 or 3)
-* wget
-* gzip
+* wget & gzip
 * zenity (for native GNOME desktop environment / can also be used in a KDE desktop environment)
 * kdialog (for native KDE desktop environment / note: **deprecated**)
 
@@ -22,7 +32,7 @@ You can download this script on [the download page](wiki/Download-the-software).
 * [[Installation as a nautilus script]]
 * [[Installation under GNOME desktop environment]]
 
-### Adjust settings
+### Adjust various settings
 
 You can **adjust several settings** to make opensubtitles-download **even better**! See more on the [[Adjust settings]] page.
 
