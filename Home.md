@@ -11,7 +11,7 @@ Subtitles service is powered by [www.opensubtitles.org](www.opensubtitles.org). 
 - Query subtitles in more than 60 different languages for documentaries, movies, TV shows and more...
 - Query subtitles in multiple languages at once.
 - Select multiple video files to search their subtitles simultaneously.
-- Use a Gtk or Qt GUI depending on your desktop environment, or just use the CLI!
+- Use a GNOME/GTK or KDE/Qt GUI depending on your desktop environment, or just use the CLI!
 - Select different target languages to search them simultaneously.
 - Detect valid video files (using mime types and file extensions).
 - Detect correct video titles by computing hash file signatures, not by reading the filenames.
