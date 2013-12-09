@@ -30,6 +30,35 @@ SubLanguageIDs = ['eng,fre']
 SubLanguageIDs = ['eng','fre']
 </pre>
 
+The **opt_file_languagecode** parameter let you decide whether or not embed _language codes_ into the subtitles file name.
+<pre>
+opt_file_languagecode  = 'auto'
+</pre>
+
+The subtitles files will look like this when this feature is enabled:
+
+<pre>
+/videos/mymovie.mp4
+/videos/mymovie_en.srt
+/videos/mymovie_fr.srt
+</pre>
+
+# GUI selection
+
+Edit your **opensubtitles-download.py** file and look for the first item in the "**Settings**" section.
+
+<pre>
+# Select your GUI:
+gui = 'auto'
+</pre>
+
+You can use this setting to force a GUI if the autodetection isn't good enough for you. This setting can also be overriden at run time with '--gui=xxx'.
+
+- auto (autodetect, fallback on CLI)
+- gnome (GNOME/GTK based environments, using 'zenity' backend)
+- kde (KDE/Qt based environments, using 'kdialog' backend)
+- CLI (Command Line Interface)
+
 # Subtitle selection windows
 
 Edit your **opensubtitles-download.py** file and look for "**Settings**" section.
@@ -44,23 +73,7 @@ You can also choose to show or hide additional columns from the slection windows
 <pre>
 opt_selection_language = 'auto'  # Show subtitles language
 opt_selection_hi       = 'auto'  # Is it a subtitles with Hearing Impaired informations
-opt_selection_cd       = 'auto'  # Number of CD
 opt_selection_rating   = 'off'   # User rating for the subtitles
 opt_selection_count    = 'off'   # Number of user downloads for the subtitle
 </pre>
 If you choose "auto", these additional columns will only be displayed if they contains valuable informations. For instance the "language" will only be displayed if you are looking for multiples languages at once, and the _HI_ column will only be displayed if at least one of the subtitles found has hearing impaired informations.
-
-# Other options
-Edit your **opensubtitles-download.py** file and look for "**Settings**" section.
-The **opt_file_languagecode** parameter let you decide whether or not embed _language codes_ into the subtitles file name.
-<pre>
-opt_file_languagecode  = 'off'
-</pre>
-
-The subtitles files will look like this when this feature is enabled:
-
-<pre>
-/videos/mymovie.mp4
-/videos/mymovie_en.srt
-/videos/mymovie_fr.srt
-</pre>
