@@ -11,6 +11,7 @@ Subtitles service is powered by [www.opensubtitles.org](www.opensubtitles.org). 
 - Query subtitles in more than 60 different languages for documentaries, movies, TV shows and more...
 - Query subtitles in multiple languages at once.
 - Select multiple video files to search their subtitles simultaneously.
+- Use a Gtk or Qt GUI depending on your desktop environment, or just use the CLI!
 - Select different target languages to search them simultaneously.
 - Detect valid video files (using mime types and file extensions).
 - Detect correct video titles by computing hash file signatures, not by reading the filenames.
@@ -25,8 +26,9 @@ You can download this script on [the download page](wiki/Download-the-software).
 ### Requirements
 * python (version 2 or 3)
 * wget & gzip
-* zenity (for native GNOME desktop environment / can also be used in a KDE desktop environment)
-* kdialog (for native KDE desktop environment / note: **deprecated**)
+* zenity (for native GNOME desktop environment integration)
+* kdialog (for native KDE desktop environment integration)
+- basic unix tools: wget & gzip (subtitles download), ps & grep (gui autodetection)
 
 ### Installation
 * [[Installation as a nautilus script]]
