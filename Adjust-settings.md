@@ -1,8 +1,8 @@
-You can adjust several settings to make opensubtitles-download even better!
+You can adjust several settings to make OpenSubtitlesDownload.py even better!
 
 # Change search language
 
-Edit your **opensubtitles-download.py** file and look for the "**Language selection**" section.
+Edit your **OpenSubtitlesDownload.py** file and look for the "**Language selection**" section.
 
 Find the **SubLanguageIDs** parameter and change it with the search language you want. You will need to uses a 2-letter ([ISO 639](http://en.wikipedia.org/wiki/ISO_639)-1) or 3-letter ([ISO 639](http://en.wikipedia.org/wiki/ISO_639)-2) language codes. You can check this [[SubLanguageID]]s list, or use [the one from opensubtitles.org](http://www.opensubtitles.org/addons/export_languages.php). The default language is English.
 <pre>
@@ -45,7 +45,7 @@ The subtitles files will look like this when this feature is enabled:
 
 # Automatic or manual mode ? 
 
-Edit your **opensubtitles-download.py** file and look for the "**Settings**" section.
+Edit your **OpenSubtitlesDownload.py** file and look for the "**Settings**" section.
 
 Find the **opt_selection_mode** parameter and change it with one of the two modes available:
 
@@ -54,7 +54,7 @@ Find the **opt_selection_mode** parameter and change it with one of the two mode
 
 # GUI selection
 
-Edit your **opensubtitles-download.py** file and look for the first item in the "**Settings**" section.
+Edit your **OpenSubtitlesDownload.py** file and look for the first item in the "**Settings**" section.
 
 <pre>
 # Select your GUI:
@@ -70,7 +70,7 @@ You can use this setting to force a GUI if the autodetection isn't good enough f
 
 # Subtitle selection windows
 
-Edit your **opensubtitles-download.py** file and look for "**Settings**" section.
+Edit your **OpenSubtitlesDownload.py** file and look for "**Settings**" section.
 You can change the width and the height of the subtitles selection windows. Values are in pixels.
 <pre>
 # You can change the subtitle selection GUI size:
