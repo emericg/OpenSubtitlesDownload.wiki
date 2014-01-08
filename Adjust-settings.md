@@ -43,6 +43,15 @@ The subtitles files will look like this when this feature is enabled:
 /videos/mymovie_fr.srt
 </pre>
 
+# Automatic or manual mode ? 
+
+Edit your **opensubtitles-download.py** file and look for the "**Settings**" section.
+
+Find the **opt_selection_mode** parameter and change it with one of the two modes available:
+
+* manual (will let you choose the subtitles you want if more than one result is available)
+* auto (for a fully automatic subtitles search and download)
+
 # GUI selection
 
 Edit your **opensubtitles-download.py** file and look for the first item in the "**Settings**" section.
