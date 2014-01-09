@@ -1,6 +1,6 @@
 Welcome to the **OpenSubtitlesDownload.py** wiki!
 
-This little software, written in _python_, is built to help you quickly **find and download subtitles for your favorite videos**. It can be used as a _nautilus script_, or as a _regular application_ working under GNOME or KDE desktop environments. You can also use it in full _console mode_!
+This little software, written in _python_, is built to help you **quickly find and download subtitles for your favorite videos**. It can be used as a _nautilus script_, or as a _regular application_ working under GNOME or KDE desktop environments. You can also use it in full _console mode_!
 
 The subtitles search is done by precisely identifying your videos using a hash computed from your files, and not by using filenames. This way, you have more chance to get the **exact subtitles corresponding to your videos**, avoiding synchronization problems between the subtitles and the soundtrack.
 
@@ -38,9 +38,9 @@ You can find this script on [the download page](wiki/Download-the-software).
 
 ### Adjust various settings
 
-You can **adjust several settings** to make OpenSubtitlesDownload.py **even better**! See more on the [[Adjust settings]] page.
+You can **adjust several settings** to make OpenSubtitlesDownload.py even **better experience** suiting your every needs! Learn more on the [[Adjust settings]] page.
 
-Available **options** includes:
+Available **settings** includes:
 
 * Language selection
 * Full automatic mode
