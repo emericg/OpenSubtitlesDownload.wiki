@@ -31,8 +31,10 @@ You can find this script on [the download page](wiki/Download-the-software).
 - basic unix tools: wget & gzip (subtitles download), ps & grep (gui autodetection)
 
 ### Installation
+* [[Usage as a regular CLI script]]
 * [[Installation as a nautilus script]]
 * [[Installation under GNOME desktop environment]]
+* [[Installation under KDE desktop environment]]
 
 ### Adjust various settings
 
