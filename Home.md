@@ -8,11 +8,10 @@ The subtitles search and download service is powered by [OpenSubtitles.org](http
 
 # Features
 
+- Use a GNOME/GTK or KDE/Qt GUI depending on your desktop environment, or just use the CLI!
 - Query subtitles in more than 60 different languages for documentaries, movies, TV shows and more...
 - Query subtitles in multiple languages at once.
-- Select multiple video files to search their subtitles simultaneously.
-- Use a GNOME/GTK or KDE/Qt GUI depending on your desktop environment, or just use the CLI!
-- Select different target languages to search them simultaneously.
+- Query subtitles for multiple video files at once.
 - Detect valid video files (using mime types and file extensions).
 - Detect correct video titles by computing hash file signatures, not by reading the filenames.
 - Download subtitles automatically if only one is available, select the one you want otherwise.
