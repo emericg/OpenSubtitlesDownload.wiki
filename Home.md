@@ -21,7 +21,7 @@ Subtitles service is powered by [opensubtitles.org](http://www.opensubtitles.org
 # Installation
 
 ### Download
-You can download this script on [the download page](wiki/Download-the-software).
+You can find this script on [the download page](wiki/Download-the-software).
 
 ### Requirements
 * python (version 2 or 3)
@@ -41,6 +41,7 @@ You can **adjust several settings** to make OpenSubtitlesDownload.py **even bett
 Available **options** includes:
 
 * Language selection
+* Full automatic mode
 * GUI window size
 * Additionnal columns for the subtitles selection window
 * Language codes embeded into the subtitles files names
@@ -51,8 +52,7 @@ Available **options** includes:
 You can help us finding bugs, proposing new functionalities and more directly on this website! Click on the "New issue" button in the menu to do that.
 
 ### Developers
-You can browse the git repository here on GitHub and submit patches!
-If you want write permission for this repository, just ask me at [emeric.grange@gmail.com](mailto:emeric.grange@gmail.com).
+You can browse the git repository here on GitHub, and submit patches and push requests!
 
 # License
 *OpenSubtitlesDownload.py* is a free software released under the [GPL v3](http://www.gnu.org/licenses/gpl.html) license.
@@ -67,4 +67,4 @@ If multiple subtitles are available, just pick one from the list!
 ![Multiple subtitles selection](http://gnome-look.org/CONTENT/content-pre3/127116-3.png)
 
 Enjoy your subtitled video!
-![Enjoy your subtitled video!](http://emericgrange.com/archives/opensubtitles-download/osd_watch.png)
+![Enjoy your subtitled video!](http://emericdev.com/archives/opensubtitles-download/osd_watch.png)
