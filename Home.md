@@ -32,7 +32,7 @@ You can find this script on [the download page](wiki/Download-the-software).
 
 ### Installation
 * [[Usage as a regular CLI script]]
-* [[Installation as a nautilus script]]
+* [[Installation as a nautilus script]] (preferred method)
 * [[Installation under GNOME desktop environment]]
 * [[Installation under KDE desktop environment]]
 
@@ -57,6 +57,7 @@ You can help us finding bugs, proposing new functionalities and more directly on
 You can browse the git repository here on GitHub, and submit patches and push requests!
 
 # License
+
 *OpenSubtitlesDownload.py* is a free software released under the [GPL v3](http://www.gnu.org/licenses/gpl.html) license.
 
 # Screenshots
