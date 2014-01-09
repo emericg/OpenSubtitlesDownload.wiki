@@ -6,7 +6,7 @@ https://github.com/emericg/opensubtitles-download/releases/tag/v3.0
 * Possibility to abort a search with the "cancel" button (previously broken)
 * Possibility to let the script work fully automatically, without user intervention needed
 * New CLI mode!
-* New KDE mode using kdialog (well, comptely untested :-)
+* New KDE mode using kdialog (well, completely untested :-)
 * Works transparently with python version 2 or 3
 * Code cleanups and internal improvments as usual
 
