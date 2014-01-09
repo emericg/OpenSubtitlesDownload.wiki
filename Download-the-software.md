@@ -1,5 +1,14 @@
 ## Stable releases
 
+### version 3.0
+https://github.com/emericg/opensubtitles-download/releases/tag/v3.0
+* New CLI mode!
+* Improved general presentation and error messages
+* Possibility to abort a search with the "cancel" button (previously broken)
+* Possibility to let the script work fully automatically, without user intervention needed
+* New KDE mode using kdialog (well, comptely untested :-)
+* Code cleanups and internal improvments as usual
+
 ### version 2.0
 https://github.com/emericg/opensubtitles-download/releases/tag/v2.0
 * Multiple language search!
