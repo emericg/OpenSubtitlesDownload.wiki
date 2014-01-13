@@ -1,5 +1,4 @@
-
-## Installation as a CLI script
+### Installation
 
 * Download the correct package
 * Extract "OpenSubtitlesDownload.py" anywhere you want
@@ -10,15 +9,15 @@
 > $ cp OpenSubtitlesDownload/OpenSubtitlesDownload.py ~/anywhereyouwant/OpenSubtitlesDownload.py  
 > $ chmod u+x ~/.local/share/nautilus/scripts/OpenSubtitlesDownload.py  
 
-## Usage
+### Usage
 
-### Force CLI mode
+#### Force CLI mode
 
 By default, the script auto-detect which GUI you are using (GNOME or KDE based desktop environment) and fallback to CLI mode only if no desktop environment is running. You may want to manually edit the script and set the **gui** variable to **cli**.  
 
 > gui = 'cli'
 
-### Arguments
+#### Arguments
 
 * Pass one or more video file(s) without any prefix
 * --gui OR -g (Select the gui type, from these options: auto, kde, gnome, cli (default: auto))
