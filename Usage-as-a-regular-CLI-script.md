@@ -20,6 +20,15 @@ By default, the script auto-detect which GUI you are using (GNOME or KDE based d
 #### Arguments
 
 * Pass one or more video file(s) without any prefix
-* --gui OR -g (Select the gui type, from these options: auto, kde, gnome, cli (default: auto))
-* --auto OR -a (Automatically choose the best subtitles, without human interaction)
-* --lang OR -l (Specify the language in which the subtitles should be downloaded. Syntax: "-l eng,fre" to search in both language. "-l eng -l fre" to download both language)
+* The order of the arguments is not important
+* Use either short or long prefix
+
+Arguments available:
+* **--help** OR -h [_Show help and exit_]
+* **--verbose** or -v [_Enables verbose output (default: disabled)_]
+* **--auto** OR -a [_Automatically choose the best subtitles, without human interaction (default: disabled)_]
+* **--gui GUI** OR -g GUI [_Select the gui type, from these options: auto, kde, gnome, cli (default: --gui auto)_]
+* **--lang LANG** OR -l LANG [_Specify the language in which the subtitles should be downloaded (default: --lang eng). Syntax: "-l eng,fre" to search in both language. "-l eng -l fre" to download both language_)]
+
+Exemple:
+> ./OpenSubtitlesDownload.py -g cli -a '/media/video1.mkv' '/media/video2.mp4'
