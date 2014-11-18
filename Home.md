@@ -69,4 +69,4 @@ If multiple subtitles are available, just pick one from the list!
 ![Multiple subtitles selection](http://gnome-look.org/CONTENT/content-pre3/127116-3.png)
 
 Enjoy your subtitled video!
-![Enjoy your subtitled video!](http://emericdev.com/archives/opensubtitles-download/osd_watch.png)
+![Enjoy your subtitled video!](https://raw.githubusercontent.com/emericg/OpenSubtitlesDownload/screenshots/enjoy-sintel.jpg)
