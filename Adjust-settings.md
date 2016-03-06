@@ -43,7 +43,7 @@ The subtitles files will look like this when this feature is enabled:
 /videos/mymovie_fr.srt
 </pre>
 
-# Use backup "search by filename"?
+# Use the "search by filename" as backup?
 
 Edit your **OpenSubtitlesDownload.py** file and look for the "**GUI settings**" section.
 
