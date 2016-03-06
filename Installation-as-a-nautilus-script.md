@@ -30,10 +30,10 @@ chmod u+x ~/.gnome2/nautilus-scripts/OpenSubtitlesDownload.py
 </pre>
 
 
-### Utilization
+### Using OpenSubtitlesDownload.py
 
-In a nautilus windows, right click on a video file, **Scripts** → **OpenSubtitlesDownload.py**
+In a nautilus windows, right click on any video file, then click on **Scripts** → **OpenSubtitlesDownload.py**
 
-It will show you a list of subtitles found on www.opensubtitles.org. Select the one you want, and it will be downloaded and saved with the same name as the video and with the correct subtitle extension.
+It will show you a list of subtitles found on www.opensubtitles.org for the selected video. Choose the one you want, and it will be downloaded and saved with the same name as the video (and with the correct file extension too!).
 
-Your player will now detect automatically the subtitle when playing your video.
+Your media player will now detect automatically the subtitles when playing your video.
