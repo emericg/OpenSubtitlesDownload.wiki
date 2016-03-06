@@ -49,8 +49,8 @@ Edit your **OpenSubtitlesDownload.py** file and look for the "**GUI settings**" 
 
 Find the **opt_backup_searchbyname** setting, and set it to either:
 
-* 'on' (default) (search subtitles using the file name if the search by movie hash fails)
-* 'off' (exit if the search by movie hash fails)
+* on (default) (search subtitles using the file name if the search by movie hash fails)
+* off (exit if the search by movie hash fails)
 
 # Automatic or manual selection mode?
 
