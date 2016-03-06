@@ -1,4 +1,4 @@
-# Language list
+The "official" list can be consulted at http://www.opensubtitles.org/addons/export_languages.php
 
 ### Albanian
 
