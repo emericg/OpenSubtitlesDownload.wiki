@@ -1,4 +1,4 @@
-# SubLanguageID
+# Language list
 
 ### Albanian
 
