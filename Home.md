@@ -21,7 +21,7 @@ The subtitles search and download service is powered by [OpenSubtitles.org](http
 # Installation
 
 ### Download
-You can find this script on [the download page](wiki/Download-the-software).
+You can find every version of this script on [the release page](https://github.com/emericg/OpenSubtitlesDownload/releases).
 
 ### Requirements
 * python (version 2 or 3)
