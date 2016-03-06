@@ -1,15 +1,15 @@
-You can adjust several settings to make OpenSubtitlesDownload.py even better!
+You can adjust a lot of settings to make OpenSubtitlesDownload.py even better!
 
 # Change search language
 
-Edit your **OpenSubtitlesDownload.py** file and look for the "**Language selection**" section.
+Edit your **OpenSubtitlesDownload.py** file and look for the "**Language settings**" section.
 
-Find the **SubLanguageIDs** parameter and change it with the search language you want. You will need to uses a 2-letter ([ISO 639](http://en.wikipedia.org/wiki/ISO_639)-1) or 3-letter ([ISO 639](http://en.wikipedia.org/wiki/ISO_639)-2) language codes. You can check this [[SubLanguageID]]s list, or use [the one from opensubtitles.org](http://www.opensubtitles.org/addons/export_languages.php). The default language is English.
+Find the **opt_language** setting and change it with the search language you want. You will need to uses a 2-letter ([ISO 639](http://en.wikipedia.org/wiki/ISO_639)-1) or 3-letter ([ISO 639](http://en.wikipedia.org/wiki/ISO_639)-2) language codes. You can check this [[SubLanguageID]]s list, or use [the one from opensubtitles.org](http://www.opensubtitles.org/addons/export_languages.php). The default language is English.
 <pre>
-SubLanguageIDs = ['eng']
+opt_language = ['eng']
 </pre>
 
-You can also search for subtitles in several languages ​​**at once**. To do that, you need to change your SubLanguageIDs like this:
+You can also search for subtitles in several languages ​​**at once**. To do that, you need to change the opt_language setting like this:
 
 **Option 1** download the first language available only
 
@@ -17,7 +17,7 @@ You can also search for subtitles in several languages ​​**at once**. To do 
 * If there is several subtitles found (either English and/or French), the user will see the "selection window" with all subtitles found in it, and can choose which subtitle he want with the help of a "language" column.
 
 <pre>
-SubLanguageIDs = ['eng,fre']
+opt_language = ['eng,fre']
 </pre>
 
 **Option 2** download all selected languages
@@ -27,12 +27,12 @@ SubLanguageIDs = ['eng,fre']
 * If there is several subtitles found (English and/or French), the user will see a different "selection window" for each language.
 
 <pre>
-SubLanguageIDs = ['eng','fre']
+opt_language = ['eng','fre']
 </pre>
 
-The **opt_file_languagecode** parameter let you decide whether or not embed _language codes_ into the subtitles file name.
+The **opt_language_suffix** setting let you decide whether or not embed _language codes_ into the subtitles file name.
 <pre>
-opt_file_languagecode  = 'auto'
+opt_language_suffix  = 'auto'
 </pre>
 
 The subtitles files will look like this when this feature is enabled:
@@ -45,7 +45,7 @@ The subtitles files will look like this when this feature is enabled:
 
 # Automatic or manual mode ? 
 
-Edit your **OpenSubtitlesDownload.py** file and look for the "**Settings**" section.
+Edit your **OpenSubtitlesDownload.py** file and look for the "**GUI settings**" section.
 
 Find the **opt_selection_mode** parameter and change it with one of the two modes available:
 
