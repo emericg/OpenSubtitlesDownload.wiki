@@ -43,11 +43,17 @@ The subtitles files will look like this when this feature is enabled:
 /videos/mymovie_fr.srt
 </pre>
 
-# Automatic or manual mode ? 
+# Use backup "search by filename"?
 
 Edit your **OpenSubtitlesDownload.py** file and look for the "**GUI settings**" section.
 
-Find the **opt_selection_mode** parameter and change it with one of the two modes available:
+Find the **opt_backup_searchbyname** setting, and set it to either 'on' (the default) or 'off'.
+
+# Automatic or manual selection mode?
+
+Edit your **OpenSubtitlesDownload.py** file and look for the "**GUI settings**" section.
+
+Find the **opt_selection_mode** setting and change it with one of the two modes available:
 
 * manual (will let you choose the subtitles you want if more than one result is available)
 * auto (for a fully automatic subtitles search and download)
@@ -58,7 +64,7 @@ Edit your **OpenSubtitlesDownload.py** file and look for the first item in the "
 
 <pre>
 # Select your GUI:
-gui = 'auto'
+opt_gui = 'auto'
 </pre>
 
 You can use this setting to force a GUI if the autodetection isn't good enough for you. This setting can also be overriden at run time with '--gui=xxx'.
@@ -66,16 +72,16 @@ You can use this setting to force a GUI if the autodetection isn't good enough f
 - auto (autodetect, fallback on CLI)
 - gnome (GNOME/GTK based environments, using 'zenity' backend)
 - kde (KDE/Qt based environments, using 'kdialog' backend)
-- CLI (Command Line Interface)
+- cli (Command Line Interface)
 
 # Subtitle selection windows
 
-Edit your **OpenSubtitlesDownload.py** file and look for "**Settings**" section.
+Edit your **OpenSubtitlesDownload.py** file and look for "**GUI settings**" section.
 You can change the width and the height of the subtitles selection windows. Values are in pixels.
 <pre>
 # You can change the subtitle selection GUI size:
-gui_width  = 720
-gui_height = 320
+opt_gui_width  = 720
+opt_gui_height = 320
 </pre>
 
 You can also choose to show or hide additional columns from the slection windows:
