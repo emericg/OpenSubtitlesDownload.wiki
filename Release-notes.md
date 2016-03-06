@@ -1,10 +1,12 @@
 ### version 3.2
+https://github.com/emericg/opensubtitles-download/releases/tag/v3.2
 * New feature: **Search subtitles over samba/ftp/http nautilus mounts!**
 * Various fixes on string sanitization
 * Longer "auto-retry" timers when opensubtitles.org is not responding
 * Code cleanups and internal improvments as usual
 
 ### version 3.1
+https://github.com/emericg/opensubtitles-download/releases/tag/v3.1
 - Bug fix release
 - Better stability for network operations
 
@@ -26,7 +28,7 @@ https://github.com/emericg/opensubtitles-download/releases/tag/v2.0
 * Updated error messages
 * Code cleanup
 
-### version 1.1 (deprecated!)
+### version 1.1
 https://github.com/emericg/opensubtitles-download/releases/tag/v1.1
 * Updated error messages
 * Progress bar when downloading subtitles
@@ -34,7 +36,7 @@ https://github.com/emericg/opensubtitles-download/releases/tag/v1.1
 * Handle file names with quotes
 * Code cleanup
 
-### version 1.0 (deprecated!)
+### version 1.0
 https://github.com/emericg/opensubtitles-download/releases/tag/v1.0
 * First public release!
 * Query subtitles for movies, documentaries, tv shows and more
