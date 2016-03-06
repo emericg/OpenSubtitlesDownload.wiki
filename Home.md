@@ -13,8 +13,9 @@ The subtitles search and download service is powered by [OpenSubtitles.org](http
 - Query subtitles in multiple languages at once.
 - Query subtitles for multiple video files at once.
 - Detect valid video files (using mime types and file extensions).
-- Detect correct video titles by computing hash file signatures, not by reading the filenames.
-- Download subtitles automatically if only one is available, select the one you want otherwise.
+- Detect correct video titles by computing hash file signatures in order to download synced subtitles!
+- If the movie detection fails, filename will still be used.
+- Download subtitles automatically if only one is available, choose the one you want otherwise.
 - Rename downloaded subtitles to match source video file. Possibility to append the language code to the file name (ex: movie_en.srt).
 
 # Installation
@@ -27,7 +28,7 @@ You can find this script on [the download page](wiki/Download-the-software).
 * wget & gzip
 * zenity (for native GNOME desktop environment integration)
 * kdialog (for native KDE desktop environment integration)
-- basic unix tools: wget & gzip (subtitles download), ps & grep (gui autodetection)
+- basic unix tools: wget & gzip (subtitles download), ps & grep (GUI autodetection)
 
 ### Installation
 * [[Usage as a regular CLI script]]
