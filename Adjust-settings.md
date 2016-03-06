@@ -6,7 +6,7 @@ Edit your **OpenSubtitlesDownload.py** file and look for the "**Language setting
 
 ## Language
 
-Find the **opt_languages** setting and change it with the search language you want. You will need to uses a 2-letter ([ISO 639](http://en.wikipedia.org/wiki/ISO_639)-1) or 3-letter ([ISO 639](http://en.wikipedia.org/wiki/ISO_639)-2) language codes. You can check this [[SubLanguageID]]s list, or use [the one from opensubtitles.org](http://www.opensubtitles.org/addons/export_languages.php). The default language is English.
+Find the **opt_languages** setting and change it with the search language you want. You will need to uses a 2-letter ([ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)) or 3-letter ([ISO 639-2](https://en.wikipedia.org/wiki/List_of_ISO_639-2_codes)) language codes. You can check this [[Language list]], or use [the one from opensubtitles.org](http://www.opensubtitles.org/addons/export_languages.php). The default language is set to English.
 <pre>
 opt_languages = ['eng']
 </pre>
