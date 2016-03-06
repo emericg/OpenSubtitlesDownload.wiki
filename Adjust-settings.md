@@ -1,4 +1,4 @@
-You can adjust a lot of settings to make OpenSubtitlesDownload.py even better!
+You can adjust so many settings to make OpenSubtitlesDownload.py even better!
 
 # Change search language
 
@@ -6,17 +6,17 @@ Edit your **OpenSubtitlesDownload.py** file and look for the "**Language setting
 
 ## Language
 
-Find the **opt_language** setting and change it with the search language you want. You will need to uses a 2-letter ([ISO 639](http://en.wikipedia.org/wiki/ISO_639)-1) or 3-letter ([ISO 639](http://en.wikipedia.org/wiki/ISO_639)-2) language codes. You can check this [[SubLanguageID]]s list, or use [the one from opensubtitles.org](http://www.opensubtitles.org/addons/export_languages.php). The default language is English.
+Find the **opt_languages** setting and change it with the search language you want. You will need to uses a 2-letter ([ISO 639](http://en.wikipedia.org/wiki/ISO_639)-1) or 3-letter ([ISO 639](http://en.wikipedia.org/wiki/ISO_639)-2) language codes. You can check this [[SubLanguageID]]s list, or use [the one from opensubtitles.org](http://www.opensubtitles.org/addons/export_languages.php). The default language is English.
 <pre>
-opt_language = ['eng']
+opt_languages = ['eng']
 </pre>
 
-You can also search for subtitles in several languages ​​**at once**. To do that, you need to change the opt_language setting like this:
+You can also search for subtitles in several languages ​​**at once**. To do that, you need to change the opt_languages setting like this:
 
 **Option 1** download the first language available only
 
 <pre>
-opt_language = ['eng,fre']    # this example will use English and French
+opt_languages = ['eng,fre']    # this example will use English and French
 </pre>
 
 * If there is only one subtitle found (either English or French), it will be automatically downloaded.
@@ -25,7 +25,7 @@ opt_language = ['eng,fre']    # this example will use English and French
 **Option 2** download all selected languages
 
 <pre>
-opt_language = ['eng','fre']    # this example will use English and French
+opt_languages = ['eng','fre']    # this example will use English and French
 </pre>
 
 * If there is only one subtitle found (either English or French), it will be automatically downloaded.
