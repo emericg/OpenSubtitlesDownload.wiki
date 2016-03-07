@@ -51,18 +51,6 @@ Available **settings** includes:
 * Language codes embeded into the subtitles files names
 * And more!
 
-# Get involved
-
-### Users
-You can help us finding bugs, proposing new functionalities and more directly on this website! Click on the "New issue" button in the menu to do that.
-
-### Developers
-You can browse the git repository here on GitHub, and submit patches and push requests!
-
-# License
-
-*OpenSubtitlesDownload.py* is a free software released under the [GPL v3](http://www.gnu.org/licenses/gpl.html) license.
-
 # Screenshots!
 
 ![Start subtitles search](https://raw.githubusercontent.com/emericg/OpenSubtitlesDownload/screenshots/osd_screenshot_launch.png)
@@ -80,3 +68,15 @@ You can even enables more infos on the selection windows:
 
 Use OpenSubtitlesDownload to search for subtitles in different languages simultaneously:
 ![Multiple languages](https://raw.githubusercontent.com/emericg/OpenSubtitlesDownload/screenshots/osd_screenshot_selection_language.png)
+
+# Get involved
+
+### Users
+You can help us finding bugs, proposing new functionalities and more directly on this website! Click on the "New issue" button in the menu to do that.
+
+### Developers
+You can browse the git repository here on GitHub, and submit patches and push requests!
+
+# License
+
+*OpenSubtitlesDownload.py* is a free software released under the [GPL v3](http://www.gnu.org/licenses/gpl.html) license.
