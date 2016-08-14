@@ -37,8 +37,8 @@ opt_languages = ['eng','fre'] # this example will use English and French
 
 The **opt_language_suffix** setting let you decide whether or not embed _language codes_ into the subtitles file name. You can also customize the separator!
 <pre>
-opt_language_suffix  = 'auto'
-opt_language_separator  = '_'
+opt_language_suffix = 'auto'
+opt_language_separator = '_'
 </pre>
 
 The subtitles files will look like this when this feature is enabled:
