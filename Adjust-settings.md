@@ -13,7 +13,7 @@ opt_languages = ['eng']
 
 You can also search for subtitles in several languages ​​**at once**. To do that, you need to change the opt_languages setting like this:
 
-**Option 1** download the first language available only > recommanded
+**Option 1** download the first language available only > **recommanded**
 
 <pre>
 opt_languages = ['eng,fre'] # this example will use English and French
@@ -22,7 +22,7 @@ opt_languages = ['eng,fre'] # this example will use English and French
 * If there is only one subtitle found (either English or French), it will be automatically downloaded.
 * If there is several subtitles found (either English and/or French), the user will see the "selection window" with all subtitles found in it, and can choose which subtitle he want with the help of a "language" column.
 
-**Option 2** download all selected languages > arguably harder to understand
+**Option 2** download all selected languages > **arguably harder to understand and use right**
 
 <pre>
 opt_languages = ['eng','fre'] # this example will use English and French
@@ -35,9 +35,10 @@ opt_languages = ['eng','fre'] # this example will use English and French
 
 ## Language suffix
 
-The **opt_language_suffix** setting let you decide whether or not embed _language codes_ into the subtitles file name.
+The **opt_language_suffix** setting let you decide whether or not embed _language codes_ into the subtitles file name. You can also customize the separator!
 <pre>
 opt_language_suffix  = 'auto'
+opt_language_separator  = '_'
 </pre>
 
 The subtitles files will look like this when this feature is enabled:
