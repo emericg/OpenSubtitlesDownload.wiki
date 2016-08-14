@@ -6,26 +6,26 @@ Edit your **OpenSubtitlesDownload.py** file and look for the "**Language setting
 
 ## Language
 
-Find the **opt_languages** setting and change it with the search language you want. You will need to uses a 2-letter ([ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)) or 3-letter ([ISO 639-2](https://en.wikipedia.org/wiki/List_of_ISO_639-2_codes)) language codes. You can check this [[Language list]], or use [the one from opensubtitles.org](http://www.opensubtitles.org/addons/export_languages.php). The default language is set to English.
+Find the **opt_languages** setting and change it with the search language you want. You will need to use a 3-letter ([ISO 639-2](https://en.wikipedia.org/wiki/List_of_ISO_639-2_codes)) language code. You can check this [[Language list]], or use [the one from opensubtitles.org](http://www.opensubtitles.org/addons/export_languages.php). The default language is set to English.
 <pre>
 opt_languages = ['eng']
 </pre>
 
 You can also search for subtitles in several languages ​​**at once**. To do that, you need to change the opt_languages setting like this:
 
-**Option 1** download the first language available only
+**Option 1** download the first language available only > recommanded
 
 <pre>
-opt_languages = ['eng,fre']    # this example will use English and French
+opt_languages = ['eng,fre'] # this example will use English and French
 </pre>
 
 * If there is only one subtitle found (either English or French), it will be automatically downloaded.
 * If there is several subtitles found (either English and/or French), the user will see the "selection window" with all subtitles found in it, and can choose which subtitle he want with the help of a "language" column.
 
-**Option 2** download all selected languages
+**Option 2** download all selected languages > arguably harder to understand
 
 <pre>
-opt_languages = ['eng','fre']    # this example will use English and French
+opt_languages = ['eng','fre'] # this example will use English and French
 </pre>
 
 * If there is only one subtitle found (either English or French), it will be automatically downloaded.
