@@ -27,7 +27,6 @@ You can find every version and changelogs for OpenSubtitlesDownload on [the rele
 
 ### Requirements
 * python (version 2 or 3)
-* wget & gzip
 * zenity (for native GNOME desktop environment integration)
 * kdialog (for native KDE desktop environment integration)
 - basic unix tools: wget & gzip (subtitles download), ps & grep (GUI autodetection)
