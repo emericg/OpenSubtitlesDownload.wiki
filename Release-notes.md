@@ -1,3 +1,12 @@
+### version 3.5
+https://github.com/emericg/opensubtitles-download/releases/tag/v3.5
+* New feature: search by filename (if the search by hash sums fails)
+* New feature: use your opensubtitles.org VIP account to avoid in-subtitles ads
+* New feature: Warn the user if a required tool (wget, gunzip) is missing
+* Improved subtitles auto selection
+* Improved error messages
+* Improved language selection
+
 ### version 3.2
 https://github.com/emericg/opensubtitles-download/releases/tag/v3.2
 * New feature: **Search subtitles over samba/ftp/http nautilus mounts!**
