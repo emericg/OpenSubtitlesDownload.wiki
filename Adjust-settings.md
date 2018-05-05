@@ -53,23 +53,26 @@ The subtitles files will look like this when this feature is enabled:
 /videos/mymovie_fr.srt
 </pre>
 
-# Use the "search by filename"
+# Adjust search mode
 
-Edit your **OpenSubtitlesDownload.py** file and look for the "**GUI settings**" section.
+Edit your **OpenSubtitlesDownload.py** file and look for the "**Search settings**" section.
 
-Find the **opt_backup_searchbyname** setting, and set it to either:
+Find the **opt_search_mode** setting, and set it to either:
 
-* on (default) (search subtitles using the file name if the search by movie hash fails)
-* off (exit if the search by movie hash fails)
+* hash (search by hash)
+* filename (search by filename)
+* hash_then_filename (default) (search by hash, then filename if no results)
+* hash_and_filename (search using both methods)
 
-# Automatic or manual selection mode?
+# Adjust selection mode?
 
-Edit your **OpenSubtitlesDownload.py** file and look for the "**GUI settings**" section.
+Edit your **OpenSubtitlesDownload.py** file and look for the "**Search settings**" section.
 
 Find the **opt_selection_mode** setting and change it with one of the two modes available:
 
-* manual (default) (will let you choose the subtitles you want if more than one result is available)
-* auto (for a fully automatic subtitles search and download)
+* manual (always let you choose the subtitles you want)
+* default (default) (in case of multiple results, let you choose the subtitles you want)
+* auto (automatically select the best subtitles found)
 
 # GUI settings
 
@@ -103,9 +106,10 @@ opt_gui_height = 320
 
 You can also choose to show or hide additional columns from the slection windows:
 <pre>
-opt_selection_language = 'auto'  # Show subtitles language
-opt_selection_hi       = 'auto'  # Is it a subtitles with Hearing Impaired informations
-opt_selection_rating   = 'off'   # User rating for the subtitles
-opt_selection_count    = 'off'   # Number of user downloads for the subtitle
+opt_selection_hi        = 'auto'  # Is it a subtitles with Hearing Impaired informations
+opt_selection_language  = 'auto'  # Show subtitles language
+opt_selection_matchedby = 'auto'  # Show subtitles search mode
+opt_selection_rating    = 'off'   # User rating for the subtitles
+opt_selection_count     = 'off'   # Number of user downloads for the subtitle
 </pre>
 If you choose "auto", these additional columns will only be displayed if they contains valuable informations. For instance the "language" will only be displayed if you are looking for multiples languages at once, and the _HI_ column will only be displayed if at least one of the subtitles found has hearing impaired informations.
