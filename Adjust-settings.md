@@ -1,7 +1,8 @@
 You can adjust so many settings to make OpenSubtitlesDownload.py even better!
 
-For [OpenSubtitlesDownload v3.0](settings30)  
-For [OpenSubtitlesDownload v3.5](settings35)  
+For [OpenSubtitlesDownload v3.0+](https://github.com/emericg/OpenSubtitlesDownload/wiki/Adjust-settings/22747669e55dba5ecae945c52bd0ac2a618a0113)  
+https://github.com/emericg/OpenSubtitlesDownload/wiki/Adjust-settings/b6c564424fc4f5e262defd6ea965cdb2d7b052b5
+For [OpenSubtitlesDownload v3.5](https://github.com/emericg/OpenSubtitlesDownload/wiki/Adjust-settings/cbefc654d49d761445305c07bea57359dde339e7)  
 For OpenSubtitlesDownload v3.6, stay here ;-)  
 
 # Change search language
