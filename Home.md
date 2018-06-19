@@ -4,7 +4,7 @@ Welcome to the **OpenSubtitlesDownload.py** wiki!
 
 The subtitles search is done by precisly **identifying your video files** by computing unique movie hash sums. This way, you have more chance to find the **exact subtitles for your videos**, avoiding synchronization problems between the subtitles and the soundtrack. But what if that doesn't work? Well, a search with the filename will be performed, but be aware: results are a bit more... unpredictable (don't worry, you will be warned! and you can even disable this feature if you want).
 
-The subtitles search and download service is powered by [opensubtitles.org](http://www.opensubtitles.org). Big thanks to their hard work on this amazing project! Be sure to [give them your support](http://www.opensubtitles.org/en/support) if you appreciate the service provided, they sure need donations for handling the ever growing hosting costs!
+The subtitles search and download service is powered by [opensubtitles.org](https://www.opensubtitles.org). Big thanks to their hard work on this amazing project! Be sure to [give them your support](https://www.opensubtitles.org/en/support) if you appreciate the service provided, they sure need donations for handling the ever growing hosting costs!
 
 Features
 --------
@@ -78,4 +78,4 @@ You can browse the git repository here on GitHub, and submit patches and push re
 
 # License
 
-*OpenSubtitlesDownload.py* is a free software released under the [GPL v3](http://www.gnu.org/licenses/gpl.html) license.
+*OpenSubtitlesDownload.py* is a free software released under the [GPL v3](https://www.gnu.org/licenses/gpl.html) license.
