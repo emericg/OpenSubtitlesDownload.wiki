@@ -6,20 +6,6 @@ The subtitles search is done by precisly **identifying your video files** by com
 
 The subtitles search and download service is powered by [opensubtitles.org](https://www.opensubtitles.org). Big thanks to their hard work on this amazing project! Be sure to [give them your support](https://www.opensubtitles.org/en/support) if you appreciate the service provided, they sure need donations for handling the ever growing hosting costs!
 
-Features
---------
-
-- Use a GNOME/GTK or KDE/Qt GUI depending on your favorite desktop environment.
-- Or just use the CLI! Great for automation, and it works on Linux and macOS.
-- Query subtitles in more than 60 different languages for documentaries, movies, TV shows and more...
-- Query subtitles in multiple languages at once.
-- Query subtitles for multiple video files at once.
-- Detect valid video files (using mime types and file extensions).
-- Detect correct video titles by computing unique movie hash sums in order to download the right subtitles for the right file!
-- If the video detection fails, search by filename will be performed as backup method.
-- Download subtitles automatically if only one is available, choose the one you want otherwise.
-- Rename downloaded subtitles to match source video file. Possibility to append the language code to the file name (ex: movie_en.srt).
-
 # Installation
 
 ### Download
