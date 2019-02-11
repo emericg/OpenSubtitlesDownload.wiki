@@ -7,7 +7,7 @@
 > $ wget https://github.com/emericg/OpenSubtitlesDownload/archive/master.zip  
 > $ unzip master.zip  
 > $ cp OpenSubtitlesDownload/OpenSubtitlesDownload.py ~/anywhereyouwant/OpenSubtitlesDownload.py  
-> $ chmod u+x ~/.local/share/nautilus/scripts/OpenSubtitlesDownload.py  
+> $ chmod u+x ~/anywhereyouwant/OpenSubtitlesDownload.py  
 
 ### Usage
 
