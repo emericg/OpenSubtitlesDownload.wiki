@@ -13,7 +13,7 @@
 
 #### Force CLI mode
 
-By default, the script auto-detect which GUI you are using (GNOME or KDE based desktop environment) and fallback to CLI mode only if no desktop environment is running. You may want to manually edit the script and set the **gui** variable to **cli**.  
+By default, the script auto-detect which GUI you are using (GNOME or KDE based desktop environment) and fallback to CLI mode only if no compatible desktop environment is running (like unknown DE or macOS/Windows). You may want to manually edit the script and set the **gui** variable to **cli**.  
 
 > opt_gui = 'cli'
 
