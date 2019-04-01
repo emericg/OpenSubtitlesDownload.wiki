@@ -57,7 +57,7 @@ Use OpenSubtitlesDownload to search for subtitles in different languages simulta
 # Get involved
 
 ### Users
-You can help us find and report bugs, propose new features, help with the documentation and more! Visit the [Issues)](https://github.com/emericg/OpenSubtitlesDownload/issues) section to start!
+You can help us find and report bugs, propose new features, help with the documentation and more! Visit the [Issues](https://github.com/emericg/OpenSubtitlesDownload/issues) section to start!
 
 ### Developers
 You can browse the code on the GitHub page, submit patches and pull requests! Your help would be greatly appreciated ;-)
