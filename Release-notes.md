@@ -3,7 +3,7 @@
 * New feature: search subtitles for all files of a folder
 * Various GUI improvements and bugfixes
 * Using CLI on Windows should now work
-* Using CLI with -i or --skip to skip files with an existing subtitles file
+* Using CLI with -i or --skip to skip search if an existing subtitles file is detected
 
 ### version 3.6
 * New feature: You can now **choose your search mode** between hash, filename, hash_then_filename, hash_and_filename (and adjust it through CLI)
