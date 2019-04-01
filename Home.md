@@ -29,11 +29,11 @@ You can **adjust several settings** to make OpenSubtitlesDownload.py even **bett
 
 Available **settings** includes:
 
-* Language selection
+* Language(s) selection
 * Full automatic mode
 * GUI window size
-* Additionnal columns for the subtitles selection window
-* Language codes embeded into the subtitles files names
+* Additional columns for the subtitles selection window
+* Language codes embedded into the subtitles files names
 * And more!
 
 # Screenshots!
@@ -57,10 +57,10 @@ Use OpenSubtitlesDownload to search for subtitles in different languages simulta
 # Get involved
 
 ### Users
-You can help us finding bugs, proposing new functionalities and more directly on this website! Click on the "New issue" button in the menu to do that.
+You can help us find and report bugs, propose new features, help with the documentation and more! Visit the (Issues)[https://github.com/emericg/OpenSubtitlesDownload/issues] section to start!
 
 ### Developers
-You can browse the git repository here on GitHub, and submit patches and push requests!
+You can browse the code on the GitHub page, submit patches and pull requests! Your help would be greatly appreciated ;-)
 
 # License
 
