@@ -13,9 +13,9 @@ You can find every version and changelogs for OpenSubtitlesDownload on [the rele
 
 ### Requirements
 * python (version 2 or 3)
-* zenity (for native GNOME desktop environment integration)
-* kdialog (for native KDE desktop environment integration)
-* basic unix tools: wget & gzip (subtitles download), ps & grep (GUI autodetection)
+* zenity (only needed for native GNOME desktop environment integration)
+* kdialog (only needed for native KDE desktop environment integration)
+* basic unix tools (only needed for GUIs): wget & gzip (GUI subtitles download), ps & grep (GUI auto-detection)
 
 ### Installation
 * [[Usage as a regular CLI script]]
@@ -57,7 +57,7 @@ Use OpenSubtitlesDownload to search for subtitles in different languages simulta
 # Get involved
 
 ### Users
-You can help us find and report bugs, propose new features, help with the documentation and more! Visit the (Issues)[https://github.com/emericg/OpenSubtitlesDownload/issues] section to start!
+You can help us find and report bugs, propose new features, help with the documentation and more! Visit the [Issues)](https://github.com/emericg/OpenSubtitlesDownload/issues) section to start!
 
 ### Developers
 You can browse the code on the GitHub page, submit patches and pull requests! Your help would be greatly appreciated ;-)
