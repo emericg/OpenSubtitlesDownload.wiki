@@ -1,3 +1,20 @@
+
+### version 4.0 (WIP)
+* New feature: search subtitles for all files of a folder
+* Various GUI improvements and bugfixes
+* Using CLI on Windows should now work
+* Using CLI with -i or --skip to skip files with an existing subtitles file
+
+### version 3.6
+* New feature: You can now **choose your search mode** between hash, filename, hash_then_filename, hash_and_filename (and adjust it through CLI)
+* New feature: You can now **choose your selection mode** between manual, default or auto (and adjust it through CLI)
+* New feature: Add a **new exit code** for successful execution but with no subtitles found
+* Fix a problem when first successful search round was disabling search by filename for next rounds
+* Add a setting (opt_search_overwrite) to avoid re-downloading an existing subtitles (disabled by default)
+* Respect language priority when auto selecting a subtitles
+* Better exceptions handling
+* Various bugfixes
+
 ### version 3.5
 https://github.com/emericg/opensubtitles-download/releases/tag/v3.5
 * New feature: search by filename (if the search by hash sums fails)
