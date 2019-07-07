@@ -31,3 +31,4 @@ Exemple:
 * **--search MODE** (or -s MODE) [_Search mode: hash, filename, hash_then_filename, hash_and_filename (default: hash_then_filename)_]
 * **--select MODE** (or -t MODE) [_Selection mode: manual, default, auto_]
 * **--auto** [_Trigger automatic selection and download of the best subtitles found_]
+* **--output PATH** (or -o PATH) [_Override subtitles download path_]
