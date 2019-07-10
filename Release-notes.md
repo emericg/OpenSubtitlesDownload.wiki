@@ -1,5 +1,5 @@
 
-### version 4.0 (WIP)
+### version 4.0
 * New feature: search subtitles files recursively by **clicking on a folder**!
 * New feature: **CLI on Windows** should now work
 * New feature: CLI usage with -i or --skip to skip search if an existing subtitles file is detected
