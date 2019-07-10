@@ -1,9 +1,12 @@
 
 ### version 4.0 (WIP)
-* New feature: search subtitles for all files of a folder
-* Various GUI improvements and bugfixes
-* Using CLI on Windows should now work
-* Using CLI with -i or --skip to skip search if an existing subtitles file is detected
+* New feature: search subtitles files recursively by **clicking on a folder**!
+* New feature: **CLI on Windows** should now work
+* New feature: CLI usage with -i or --skip to skip search if an existing subtitles file is detected
+* New feature: CLI usage with -o or --output to override subtitles download path
+* Fixed KDE and kdialog support
+* Minor bugfixes and security related improvements
+* Minor GUI improvements
 
 ### version 3.6
 * New feature: You can now **choose your search mode** between hash, filename, hash_then_filename, hash_and_filename (and adjust it through CLI)
