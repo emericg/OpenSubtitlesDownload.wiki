@@ -18,7 +18,7 @@ You can find every version and changelogs for OpenSubtitlesDownload on [the rele
 * basic unix tools (only needed for GUIs): wget & gzip (GUI subtitles download), ps & grep (GUI auto-detection)
 
 ### Installation
-* [[Usage as a regular CLI script]]
+* [[Usage as a CLI script]]
 * [[Usage as a nautilus script]] (preferred method)
 * [[Installation under GNOME desktop environment]]
 * [[Installation under KDE desktop environment]]
