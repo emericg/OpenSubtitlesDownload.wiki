@@ -1,6 +1,6 @@
 Welcome to the **OpenSubtitlesDownload.py** wiki!
 
-**OpenSubtitlesDownload.py** is a small Linux/macOS software written in python, built to help you **quickly find and download subtitles for your favorite videos**. It can be used as a nautilus script, or as a regular application working under GNOME or KDE desktop environments. You can also use it in full CLI mode (Command Line Interface) on your NAS, Raspberry Pi or anywhere you want really!
+**OpenSubtitlesDownload.py** is a small software written in Python, built to help you **quickly find and download subtitles** for your favorite videos. It can be used as a nautilus script, or as a regular application working under GNOME or KDE desktop environments. You can also use it in full CLI mode (Command Line Interface) on your NAS, Raspberry Pi or anywhere you want really, as long as you have a working Python interpreter.
 
 The subtitles search is done by precisly **identifying your video files** by computing unique movie hash sums. This way, you have more chance to find the **exact subtitles for your videos**, avoiding synchronization problems between the subtitles and the soundtrack. But what if that doesn't work? Well, a search with the filename will be performed, but be aware: results are a bit more... unpredictable (don't worry, you will be warned! and you can even disable this feature if you want).
 
@@ -64,4 +64,7 @@ You can browse the code on the GitHub page, submit patches and pull requests! Yo
 
 # License
 
-*OpenSubtitlesDownload.py* is a free software released under the [GPL v3](https://www.gnu.org/licenses/gpl.html) license.
+OpenSubtitlesDownload.py is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 3 of the License, or (at your option) any later version.  
+Read the [full license](https://www.gnu.org/licenses/gpl-3.0.txt) on the FSF website.
+
+Emeric Grange <emeric.grange@gmail.com>
