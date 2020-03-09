@@ -20,8 +20,10 @@ You can find every version and changelogs for OpenSubtitlesDownload on [the rele
 ### Installation
 * [[Usage as a CLI script]]
 * [[Usage as a nautilus script]] (preferred method)
-* [[Installation under GNOME desktop environment]]
-* [[Installation under KDE desktop environment]]
+* [[Installation on linux, with GNOME desktop]]
+* [[Installation on linux, with KDE desktop]]
+* [[Installation on macOS]]
+* [[Installation on Windows]]
 
 ### Adjust various settings
 
