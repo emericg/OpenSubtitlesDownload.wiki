@@ -2,7 +2,19 @@ You can adjust so many settings to make OpenSubtitlesDownload.py even better!
 
 For [OpenSubtitlesDownload v3.0+](https://github.com/emericg/OpenSubtitlesDownload/wiki/Adjust-settings/22747669e55dba5ecae945c52bd0ac2a618a0113)  
 For [OpenSubtitlesDownload v3.5](https://github.com/emericg/OpenSubtitlesDownload/wiki/Adjust-settings/cbefc654d49d761445305c07bea57359dde339e7)  
-For OpenSubtitlesDownload v3.6+, stay here ;-)  
+For OpenSubtitlesDownload v3.6 and up, stay here ;-)  
+
+## Log in with a registered user
+
+In some occasions (?), the OpenSubtitles API is locked for registered user only.
+
+To continue using applications (like this one) you'll just need to create an account on [opensubtitles.org website](https://www.opensubtitles.org/en/newuser) and use it with the application by editing your _OpenSubtitlesDownload.py_ file and look for the "_Opensubtitles.org server settings_" section at the begining of the file.
+Look for **osd_username** and **osd_password** fields.
+
+<pre>
+osd_username = 'set your username'
+osd_password = 'choosen password'
+</pre>
 
 # Change search language
 
