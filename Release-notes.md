@@ -1,4 +1,11 @@
 
+### Version 4.1
+https://github.com/emericg/opensubtitles-download/releases/tag/v4.1
+* New feature: subtitles are now downloaded in UTF-8 encoded files (deactivatable)
+* New feature: check files in folder recursively (ONLY when using the CLI)
+* Fix some issues with string escaping for file name and title
+* Improve behaviour when too many request in a short time are made
+
 ### Version 4.0
 https://github.com/emericg/opensubtitles-download/releases/tag/v4.0
 * New feature: search subtitles files recursively by **clicking on a folder**!
