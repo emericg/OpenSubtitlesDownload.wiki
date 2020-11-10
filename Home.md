@@ -25,6 +25,10 @@ You can find every version and changelogs for OpenSubtitlesDownload on [the rele
 * [[Installation on macOS]]
 * [[Installation on Windows]]
 
+### Use a valid user account
+
+[[Log in with a registered user]] like explained on this page if you experience **401 unauthorized** errors.
+
 ### Adjust various settings
 
 You can **adjust several settings** to make OpenSubtitlesDownload.py even **better experience** suiting your every needs! Learn more on the [[Adjust settings]] page.
