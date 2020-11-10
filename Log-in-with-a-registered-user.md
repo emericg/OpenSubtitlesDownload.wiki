@@ -25,7 +25,7 @@ If you are concern by this issue, the symptoms are **401 unauthorized** error me
 To continue using OpenSubtitlesDownload you simply need to:
 
 - [create an account](https://www.opensubtitles.org/en/newuser) on opensubtitles.org website
-- use that account with the script
+- use that account with the script:
 
 ### Using an account by editing the script
 
