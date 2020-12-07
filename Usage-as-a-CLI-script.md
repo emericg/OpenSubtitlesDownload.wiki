@@ -1,6 +1,7 @@
 ### Installation
 
-* Download the latest version of the script anywhere you want
+* Download latest version from the [release page](https://github.com/emericg/OpenSubtitlesDownload/releases) and extract it anywhere you want
+
 * Make it executable
 
 > $ wget https://raw.githubusercontent.com/emericg/OpenSubtitlesDownload/master/OpenSubtitlesDownload.py  
