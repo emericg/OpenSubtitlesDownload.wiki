@@ -12,7 +12,8 @@ The subtitles search and download service is powered by [opensubtitles.org](http
 You can find every version and changelogs for OpenSubtitlesDownload on [the releases page](https://github.com/emericg/OpenSubtitlesDownload/releases).
 
 ### Requirements
-* python (version 2 or 3)
+* python 3 (v5+)
+* python 2/3 (up to v4)
 * zenity (only needed for native GNOME desktop environment integration)
 * kdialog (only needed for native KDE desktop environment integration)
 * basic unix tools (only needed for GUIs): wget & gzip (GUI subtitles download), ps & grep (GUI auto-detection)
