@@ -6,30 +6,30 @@ The subtitles search is done by precisly **identifying your video files** by com
 
 The subtitles search and download service is powered by [opensubtitles.org](https://www.opensubtitles.org). Big thanks to their hard work on this amazing project! Be sure to [give them your support](https://www.opensubtitles.org/en/support) if you appreciate the service provided, they sure need donations for handling the ever growing hosting costs!
 
-# Installation
+## Installation
 
-### Download
+#### Download
 You can find every version and changelogs for OpenSubtitlesDownload on [the releases page](https://github.com/emericg/OpenSubtitlesDownload/releases).
 
-### Requirements
+#### Requirements
 * python 3 (v5+)
 * python 2/3 (up to v4)
 * zenity (only needed for native GNOME desktop environment integration)
 * kdialog (only needed for native KDE desktop environment integration)
 * basic unix tools (only needed for GUIs): wget & gzip (GUI subtitles download), ps & grep (GUI auto-detection)
 
-### Installation
+#### Installation
 * [[Usage as a CLI script]]
 * [[Usage as a nautilus script]] (preferred method)
 * [[Installation on linux]] (with GNOME or KDE desktop)
 * [[Installation on macOS]]
 * [[Installation on Windows]]
 
-### Use a valid user account
+#### Use a valid user account
 
 [[Log in with a registered user]] like explained on this page if you experience **401 unauthorized** errors.
 
-### Adjust various settings
+#### Adjust various settings
 
 You can **adjust several settings** to make OpenSubtitlesDownload.py even **better experience** suiting your every needs! Learn more on the [[Adjust settings]] page.
 
@@ -42,35 +42,31 @@ Available **settings** includes:
 * Language codes embedded into the subtitles files names
 * And more!
 
-# Screenshots!
+## Screenshots!
 
-![Start subtitles search](https://raw.githubusercontent.com/emericg/OpenSubtitlesDownload/screenshots/osd_screenshot_launch.png)
+Start the search with a simple right click on a video file.
+![Start subtitles search](https://i.imgur.com/gO02lb5.png)
 
-![Download selected subtitles](https://raw.githubusercontent.com/emericg/OpenSubtitlesDownload/screenshots/osd_screenshot_autodownload.png)
+If multiple subtitles are available, choose the one you want from the list!
+![Multiple subtitles selection](https://i.imgur.com/v6C9QP4.png)
+
+The download will only take a moment.
+![Download selected subtitles](https://i.imgur.com/CI99lyx.png)
 
 Enjoy your subtitled video!
-![Enjoy your subtitled video!](https://raw.githubusercontent.com/emericg/OpenSubtitlesDownload/screenshots/enjoy-sintel.jpg)
+![Enjoy your subtitled video!](https://i.imgur.com/9KKvISR.jpg)
 
-If multiple subtitles are available, just pick one from the list!
-![Multiple subtitles selection](https://raw.githubusercontent.com/emericg/OpenSubtitlesDownload/screenshots/osd_screenshot_selection.png)
+## Get involved
 
-You can even enables more infos on the selection windows:
-![Custom subtitles selection](https://raw.githubusercontent.com/emericg/OpenSubtitlesDownload/screenshots/osd_screenshot_selection_custom.png)
-
-Use OpenSubtitlesDownload to search for subtitles in different languages simultaneously:
-![Multiple languages](https://raw.githubusercontent.com/emericg/OpenSubtitlesDownload/screenshots/osd_screenshot_selection_language.png)
-
-# Get involved
-
-### Users
+#### Users
 You can help us find and report bugs, propose new features, help with the documentation and more! Visit the [Issues](https://github.com/emericg/OpenSubtitlesDownload/issues) section to start!
 
-### Developers
+#### Developers
 You can browse the code on the GitHub page, submit patches and pull requests! Your help would be greatly appreciated ;-)
 
-# License
+## License
 
 OpenSubtitlesDownload.py is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 3 of the License, or (at your option) any later version.  
 Read the [full license](https://www.gnu.org/licenses/gpl-3.0.txt) on the FSF website.
 
-Emeric Grange <emeric.grange@gmail.com>
+> Emeric Grange <emeric.grange@gmail.com>
