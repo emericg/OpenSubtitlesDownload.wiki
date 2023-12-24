@@ -1,4 +1,6 @@
-More information here: https://opensubtitles.stoplight.io/docs/opensubtitles-api/1de776d20e873-languages
+Change the search language by using any supported 2-letter (ISO 639-1) language code:
+> https://en.wikipedia.org/wiki/List_of_ISO_639-2_codes
+> All supported language codes: https://opensubtitles.stoplight.io/docs/opensubtitles-api/1de776d20e873-languages
 
 ```
 {
