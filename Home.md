@@ -1,10 +1,10 @@
 Welcome to the **OpenSubtitlesDownload.py** wiki!
 
-**OpenSubtitlesDownload.py** is a small software written in Python, built to help you **quickly find and download subtitles** for your favorite videos. It can be used as a nautilus script, or as a regular application working under GNOME or KDE desktop environments. You can also use it in full CLI mode (Command Line Interface) on your NAS, Raspberry Pi or anywhere you want really, as long as you have a working Python interpreter.
+**OpenSubtitlesDownload.py** is a small software written in Python, built to help you **quickly find and download subtitles** for your favorite videos. It can be used as a nautilus script, or as a regular application working under GNOME or KDE desktop environments. You can also use it in full CLI mode (Command Line Interface) on your NAS, Raspberry Pi, or anywhere you want really, as long as you have a working Python interpreter.
 
-The subtitles search is done by precisly **identifying your video files** by computing unique movie hash sums. This way, you have more chance to find the **exact subtitles for your videos**, avoiding synchronization problems between the subtitles and the soundtrack. But what if that doesn't work? Well, a search with the filename will be performed, but be aware: results are a bit more... unpredictable (don't worry, you will be warned! and you can even disable this feature if you want).
+The subtitles search is done by precisely **identifying your video files** by computing unique movie hash sums. This way, you have more chance to find the **exact subtitles for your videos**, avoiding synchronization problems between the subtitles and the soundtrack. But what if that doesn't work? Well, a search with the filename will be performed, but be aware: results are a bit more... unpredictable (don't worry, you will be warned! And you can even disable this feature if you want).
 
-The subtitles search and download service is powered by [opensubtitles.org](https://www.opensubtitles.org). Big thanks to their hard work on this amazing project! Be sure to [give them your support](https://www.opensubtitles.org/en/support) if you appreciate the service provided, they sure need donations for handling the ever growing hosting costs!
+The subtitles search and download service is powered by [opensubtitles.org](https://www.opensubtitles.com/en/home). Big thanks to their hard work on this amazing project! Be sure to [give them your support](https://www.opensubtitles.com/en/support_us) if you appreciate the service provided, they sure need donations for handling the ever-growing hosting costs!
 
 ## Installation
 
@@ -12,8 +12,7 @@ The subtitles search and download service is powered by [opensubtitles.org](http
 You can find every version and changelogs for OpenSubtitlesDownload on [the releases page](https://github.com/emericg/OpenSubtitlesDownload/releases).
 
 #### Requirements
-* python 3 (v5+)
-* python 2/3 (up to v4)
+* python 3
 * zenity (only needed for native GNOME desktop environment integration)
 * kdialog (only needed for native KDE desktop environment integration)
 * basic unix tools (only needed for GUIs): wget & gzip (GUI subtitles download), ps & grep (GUI auto-detection)
