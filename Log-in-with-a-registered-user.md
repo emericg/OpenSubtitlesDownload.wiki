@@ -1,12 +1,12 @@
 ## Using an OpenSubtitles account
 
-> An opensubtitles.com account is REQUIRED to use this application
+> An opensubtitles.com account is **REQUIRED** to use this application
 
 > The old opensubtitles.ORG accounts won't work anymore, unless you migrated them from the new website
 
 To use OpenSubtitlesDownload you need to:
 - [Create an account](https://www.opensubtitles.com/) on opensubtitles.com website
-- [Use that account](https://github.com/emericg/OpenSubtitlesDownload/wiki/Adjust-settings#log-in-with-a-registered-user) with the script
+- [Use that account](https://github.com/emericg/OpenSubtitlesDownload/wiki/Adjust-settings#log-in-with-a-registered-user) with the application
 
 ### Using an account with the GUIs
 
