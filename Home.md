@@ -26,7 +26,7 @@ You can find every version and changelogs for OpenSubtitlesDownload on [the rele
 
 #### Use a valid user account
 
-> A valid account is REQUIRED
+> A valid account from opensubtitles.com is REQUIRED to use this application
 
 [[Log in with a registered user]] like explained on this page if you experience **401 unauthorized** errors.
 
