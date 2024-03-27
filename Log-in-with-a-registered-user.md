@@ -1,6 +1,6 @@
 ## Using an OpenSubtitles account
 
-> An opensubtitles.com account is **REQUIRED** to use this application
+> A valid account from opensubtitles.com is **REQUIRED** to use this application
 
 > The old opensubtitles.ORG accounts won't work anymore, unless you migrated them from the new website
 
@@ -14,13 +14,15 @@ Edit your _OpenSubtitlesDownload.py_ file and look for the "_OpenSubtitles.com a
 Look for the **osd_username** and **osd_password** fields.
 
 <pre>
-osd_username = 'set your username'
+osd_username = 'set your username, NOT your account email address'
 osd_password = 'chosen password'
 </pre>
 
 ### Using an account with the CLI
 
 You can also set the username and password directly when using the CLI, by using _--username_ and _--password_ arguments.
+
+
 
 ## History
 
