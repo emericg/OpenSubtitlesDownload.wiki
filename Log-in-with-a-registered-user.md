@@ -5,13 +5,13 @@
 > The old opensubtitles.ORG accounts won't work anymore, unless you migrated them from the new website
 
 To use OpenSubtitlesDownload you need to:
-- [Create an account](https://www.opensubtitles.com/) on opensubtitles.com website
+- Create an account on [opensubtitles.com](https://www.opensubtitles.com/) website
 - [Use that account](https://github.com/emericg/OpenSubtitlesDownload/wiki/Adjust-settings#log-in-with-a-registered-user) with the application
 
 ### Using an account with the GUIs
 
-Edit your _OpenSubtitlesDownload.py_ file and look for the "_OpenSubtitles.com account_" section at the beginning of the file.  
-Look for the **osd_username** and **osd_password** fields.
+- Edit your _OpenSubtitlesDownload.py_ file and look for the "_OpenSubtitles.com account_" section at the beginning of the file.  
+- Look for the **osd_username** and **osd_password** fields:
 
 <pre>
 osd_username = 'set your username, NOT your account email address'
@@ -21,6 +21,7 @@ osd_password = 'chosen password'
 ### Using an account with the CLI
 
 You can also set the username and password directly when using the CLI, by using _--username_ and _--password_ arguments.
+
 
 
 
