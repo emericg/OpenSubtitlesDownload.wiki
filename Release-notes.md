@@ -1,3 +1,7 @@
+### Version 6+
+
+https://github.com/emericg/opensubtitles-download/releases/
+
 ### Version 5.0
 https://github.com/emericg/opensubtitles-download/releases/tag/v5.0
 - **This release requires Python 3+**
