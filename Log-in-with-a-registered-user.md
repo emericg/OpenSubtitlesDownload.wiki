@@ -4,7 +4,7 @@
 
 > The old opensubtitles.ORG accounts won't work anymore, unless you migrated them from the new website
 
-To use OpenSubtitlesDownload you need to:
+To use OpenSubtitlesDownload v6+ you need to:
 - Create an account on [opensubtitles.com](https://www.opensubtitles.com/) website
 - [Use that account](https://github.com/emericg/OpenSubtitlesDownload/wiki/Adjust-settings#log-in-with-a-registered-user) with the application
 
@@ -22,10 +22,13 @@ osd_password = 'chosen password'
 
 You can also set the username and password directly when using the CLI, by using _--username_ and _--password_ arguments.
 
+### Using environment variables
+
+You can also set the username and password using environment variables, by using `OSD_ENV_USERNAME` and `OSD_ENV_PASSWORD` variables. Since OpenSubtitlesDownload v6.5.
 
 
 
-## History
+## A bit of history
 
 ### January 2024 update: OpenSubtitles.com is replacing OpenSubtitles.org
 
